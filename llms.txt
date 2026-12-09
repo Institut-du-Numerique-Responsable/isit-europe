@@ -27,7 +27,9 @@
 - [Sustainable IT Certificate](https://institutnr.org/sustainable-it-certificate-of-knowledge): knowledge certification exam following the MOOC.
 - [Sustainable IT Label](https://isit-be.org/the-sustainable-it-label): demanding validation of an organisation's global Sustainable IT approach.
 - [Digital Experts Directory](https://experts.isit-europe.org/): directory of qualified Sustainable IT experts across Europe.
-- [Open source on GitHub](https://github.com/Institut-du-Numerique-Responsable): `green-claude` (eco-design rules for AI coding assistants), `skill-nr` (Sustainable IT rules for AI assistants), and other projects including the source of this website.
+- [Open source on GitHub](https://github.com/Institut-du-Numerique-Responsable): Sustainable IT skills for AI coding assistants, open to everyone: [`green-claude`](https://institut-du-numerique-responsable.github.io/green-claude/) (Claude Code), [`green-codex`](https://institut-du-numerique-responsable.github.io/green-codex/) (Codex) and [`green-vibe`](https://github.com/Institut-du-Numerique-Responsable/green-vibe) (Mistral Vibe). `skill-nr` (Sustainable IT rules for AI assistants) stays reserved for ISIT and INR members. Other projects include the source of this website.
+- [Perf Sentinel](https://perf-sentinel.dev/): lightweight, polyglot open-source tool that detects performance anti-patterns (N+1 queries, redundant calls, slow I/O) in execution traces and scores their carbon impact.
+- [Sustainable IT Clause Library](https://institutnr.org/clausier-numerique-ecoresponsable): 102 model clauses by INR and the FTCC for bringing Sustainable IT into IT procurement (RFI/RFP, tender specifications, contracts). CC BY 4.0, in French.
 
 ## Pages
 
