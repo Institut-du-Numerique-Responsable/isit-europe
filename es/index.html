@@ -89,21 +89,161 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "ISIT Europe",
-      "description": "La red europea de Institutos de IT Sostenible - Bélgica, Francia y Suiza.",
-      "url": "https://isit-europe.org/es/",
-      "foundingDate": "2014",
-      "logo": "https://isit-europe.org/medias/favicon.png",
-      "sameAs": [
-        "https://isit-be.org",
-        "https://institutnr.org",
-        "https://isit-ch.org"
-      ],
-      "member": [
-        { "@type": "Organization", "name": "ISIT Belgium", "url": "https://isit-be.org" },
-        { "@type": "Organization", "name": "INR France", "url": "https://institutnr.org" },
-        { "@type": "Organization", "name": "ISIT Switzerland", "url": "https://isit-ch.org" }
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://isit-europe.org/#organization",
+          "name": "ISIT Europe",
+          "description": "La red europea de Institutos de IT Sostenible - Bélgica, Francia y Suiza.",
+          "url": "https://isit-europe.org/",
+          "foundingDate": "2014",
+          "logo": "https://isit-europe.org/medias/favicon.png",
+          "sameAs": [
+            "https://github.com/Institut-du-Numerique-Responsable"
+          ],
+          "member": [
+            {
+              "@type": "Organization",
+              "name": "ISIT Belgium",
+              "url": "https://isit-be.org"
+            },
+            {
+              "@type": "Organization",
+              "name": "INR France",
+              "url": "https://institutnr.org"
+            },
+            {
+              "@type": "Organization",
+              "name": "ISIT Switzerland",
+              "url": "https://isit-ch.org"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://isit-europe.org/#website",
+          "url": "https://isit-europe.org/",
+          "name": "ISIT Europe",
+          "inLanguage": [
+            "en",
+            "fr",
+            "de",
+            "es",
+            "it"
+          ],
+          "publisher": {
+            "@id": "https://isit-europe.org/#organization"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://isit-europe.org/es/#page",
+          "url": "https://isit-europe.org/es/",
+          "name": "ISIT Europe | La red europea de Institutos de IT Sostenible",
+          "description": "ISIT Europe reúne los Institutos de IT Sostenible belga, francés y suizo para reducir la huella ambiental y social de los servicios digitales.",
+          "inLanguage": "es",
+          "isPartOf": {
+            "@id": "https://isit-europe.org/#website"
+          },
+          "about": {
+            "@id": "https://isit-europe.org/#organization"
+          },
+          "mainEntity": {
+            "@id": "https://isit-europe.org/es/#projects"
+          }
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://isit-europe.org/es/#projects",
+          "name": "Nuestros proyectos",
+          "numberOfItems": 14,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "WeNR",
+              "url": "https://wenr.isit-europe.org/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "MOOC de IT Sostenible",
+              "url": "https://www.academie-nr.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Certificado de IT Sostenible",
+              "url": "https://institutnr.org/sustainable-it-certificate-of-knowledge"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Carta de IT Sostenible",
+              "url": "https://charter.isit-europe.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Sello de IT Sostenible",
+              "url": "https://isit-be.org/the-sustainable-it-label"
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "name": "Myimpact",
+              "url": "https://myimpact.isit-europe.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "name": "Manual de diseño de servicios digitales sostenibles",
+              "url": "https://gr491.isit-europe.org/en"
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "name": "Directorio de expertos digitales",
+              "url": "https://experts.isit-europe.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "name": "Green Claude",
+              "url": "https://institut-du-numerique-responsable.github.io/green-claude/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "name": "Green Codex",
+              "url": "https://institut-du-numerique-responsable.github.io/green-codex/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 11,
+              "name": "Green Vibe",
+              "url": "https://github.com/Institut-du-Numerique-Responsable/green-vibe"
+            },
+            {
+              "@type": "ListItem",
+              "position": 12,
+              "name": "Open source en GitHub",
+              "url": "https://github.com/Institut-du-Numerique-Responsable"
+            },
+            {
+              "@type": "ListItem",
+              "position": 13,
+              "name": "Perf Sentinel",
+              "url": "https://perf-sentinel.dev/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 14,
+              "name": "Cláusulas de Digital Responsable",
+              "url": "https://institutnr.org/clausier-numerique-ecoresponsable"
+            }
+          ]
+        }
       ]
     }
     </script>
