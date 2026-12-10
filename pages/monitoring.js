@@ -15,7 +15,12 @@ const PAGES = [
   ['fr', '/fr/declaration-accessibilite.html'],
   ['de', '/de/barrierefreiheitserklaerung.html'],
   ['it', '/it/dichiarazione-di-accessibilita.html'],
-  ['es', '/es/declaracion-de-accesibilidad.html']
+  ['es', '/es/declaracion-de-accesibilidad.html'],
+  ['en', '/cookies.html'],
+  ['fr', '/fr/cookies.html'],
+  ['de', '/de/cookies.html'],
+  ['it', '/it/cookies.html'],
+  ['es', '/es/cookies.html']
 ];
 
 const ASSETS = [
