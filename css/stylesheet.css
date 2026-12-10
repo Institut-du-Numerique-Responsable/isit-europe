@@ -622,6 +622,83 @@ section h2 {
     outline-offset: .3rem;
 }
 
+/* Social sharing buttons */
+.social-sharing {
+    margin: 24px 0;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.social-sharing a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background-color: #357692;
+    color: #fff;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.social-sharing a svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
+
+.social-sharing a:hover,
+.social-sharing a:focus-visible {
+    background-color: #007897;
+    transform: scale(1.1);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.24);
+}
+
+/* Legal notices list */
+.legal-list {
+    padding: 0 0 10px 20px;
+    color: #006d90;
+    font-size: 0.9rem;
+    line-height: 1.8rem;
+}
+
+/* Page title (used on subpages instead of the large h1) */
+.page-title {
+    font-size: 2rem;
+    width: 100%;
+}
+
+/* Single-column layout for subpages */
+.single-col {
+    display: block;
+}
+
+.single-col main#main-content {
+    width: 100%;
+    max-width: 900px;
+}
+
+/* Inline table used in about page */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+.info-table th, .info-table td {
+    padding: 8px 6px;
+    text-align: left;
+}
+.info-table thead tr {
+    border-bottom: 2px solid var(--border-color);
+}
+.info-table tbody tr {
+    border-bottom: 1px solid var(--border-color);
+}
+
 /* Print */
 @media print {
 	nav.lang-switcher, footer { display: none; }

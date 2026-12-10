@@ -1,0 +1,176 @@
+{
+  "css/stylesheet.css": {
+    "mtime": 1788679879.1045804,
+    "seen": 1796836248.262562,
+    "ast_hash": "f60227ccba755b63a7376b12d16ffb0e",
+    "semantic_hash": "f60227ccba755b63a7376b12d16ffb0e"
+  },
+  "js/matomo.js": {
+    "mtime": 1790809485.7191133,
+    "seen": 1796836248.2625651,
+    "ast_hash": "f0d425420b8b5176b442dc925d360db8",
+    "semantic_hash": "f0d425420b8b5176b442dc925d360db8"
+  },
+  "pages/monitoring.js": {
+    "mtime": 1784823513.6940181,
+    "seen": 1796836248.2625659,
+    "ast_hash": "ee14396604e77aa2cd79c4b41a805364",
+    "semantic_hash": "ee14396604e77aa2cd79c4b41a805364"
+  },
+  ".well-known/security.txt": {
+    "mtime": 1778571691.303887,
+    "seen": 1796836248.2625668,
+    "ast_hash": "21e6fdb36d0f27a7799f14e911f3f15c",
+    "semantic_hash": "21e6fdb36d0f27a7799f14e911f3f15c"
+  },
+  "CONTRIBUTING.md": {
+    "mtime": 1780240563.5659022,
+    "seen": 1796836248.262568,
+    "ast_hash": "2deee72a6579fa2964c1dd4f970006c1",
+    "semantic_hash": "2deee72a6579fa2964c1dd4f970006c1"
+  },
+  "README.md": {
+    "mtime": 1788679665.3889587,
+    "seen": 1796836248.262568,
+    "ast_hash": "0b1776d0a48ea5687496f7c2e35d14fb",
+    "semantic_hash": "0b1776d0a48ea5687496f7c2e35d14fb"
+  },
+  "about.html": {
+    "mtime": 1796824150.7554007,
+    "seen": 1796836248.262569,
+    "ast_hash": "16467d4e333f7230bb9679117275c393",
+    "semantic_hash": "16467d4e333f7230bb9679117275c393"
+  },
+  "accessibility-declaration.html": {
+    "mtime": 1788679378.9752297,
+    "seen": 1796836248.26257,
+    "ast_hash": "792c21fa1d9e8d00e6b141a32128b297",
+    "semantic_hash": "792c21fa1d9e8d00e6b141a32128b297"
+  },
+  "de/about.html": {
+    "mtime": 1796824150.755634,
+    "seen": 1796836248.26257,
+    "ast_hash": "783a2006fb8208f16572e3d5cd599c57",
+    "semantic_hash": "783a2006fb8208f16572e3d5cd599c57"
+  },
+  "de/barrierefreiheitserklaerung.html": {
+    "mtime": 1788679378.9765234,
+    "seen": 1796836248.262571,
+    "ast_hash": "130114770a77990db455c19048d0bc31",
+    "semantic_hash": "130114770a77990db455c19048d0bc31"
+  },
+  "de/index.html": {
+    "mtime": 1796825875.4509392,
+    "seen": 1796836248.262571,
+    "ast_hash": "10252a8b0b151a9254a1c8e658930681",
+    "semantic_hash": "10252a8b0b151a9254a1c8e658930681"
+  },
+  "de/legal-notices.html": {
+    "mtime": 1788680552.2928638,
+    "seen": 1796836248.262572,
+    "ast_hash": "27b1225f528c0aeaf0363f8299afee43",
+    "semantic_hash": "27b1225f528c0aeaf0363f8299afee43"
+  },
+  "es/about.html": {
+    "mtime": 1796824150.756003,
+    "seen": 1796836248.262572,
+    "ast_hash": "2916d40b6610a35ed04376e1fd40895e",
+    "semantic_hash": "2916d40b6610a35ed04376e1fd40895e"
+  },
+  "es/declaracion-de-accesibilidad.html": {
+    "mtime": 1788679378.9793901,
+    "seen": 1796836248.262573,
+    "ast_hash": "9a8559a4b71878549fedcf43ddc99e34",
+    "semantic_hash": "9a8559a4b71878549fedcf43ddc99e34"
+  },
+  "es/index.html": {
+    "mtime": 1796825875.4578714,
+    "seen": 1796836248.2625742,
+    "ast_hash": "9231d39a8c6f9d7097c21e6662abf267",
+    "semantic_hash": "9231d39a8c6f9d7097c21e6662abf267"
+  },
+  "es/legal-notices.html": {
+    "mtime": 1788680552.3026128,
+    "seen": 1796836248.2625742,
+    "ast_hash": "64b7359b0351f5a1b58b33357522a33b",
+    "semantic_hash": "64b7359b0351f5a1b58b33357522a33b"
+  },
+  "fr/about.html": {
+    "mtime": 1796824150.7563167,
+    "seen": 1796836248.2625751,
+    "ast_hash": "7829c88cbc6294cecd9d027ec1f25069",
+    "semantic_hash": "7829c88cbc6294cecd9d027ec1f25069"
+  },
+  "fr/declaration-accessibilite.html": {
+    "mtime": 1788679378.9819098,
+    "seen": 1796836248.2625751,
+    "ast_hash": "902ab2dda1818cc8a72669584a47fe4e",
+    "semantic_hash": "902ab2dda1818cc8a72669584a47fe4e"
+  },
+  "fr/index.html": {
+    "mtime": 1796825875.4649427,
+    "seen": 1796836248.262576,
+    "ast_hash": "eed5d0f00258c91bce6388a271c9aed7",
+    "semantic_hash": "eed5d0f00258c91bce6388a271c9aed7"
+  },
+  "fr/legal-notices.html": {
+    "mtime": 1788680552.287872,
+    "seen": 1796836248.262576,
+    "ast_hash": "6c35a455ee1455ba5b7799edc0e51cbe",
+    "semantic_hash": "6c35a455ee1455ba5b7799edc0e51cbe"
+  },
+  "index.html": {
+    "mtime": 1796825875.4719496,
+    "seen": 1796836248.2625768,
+    "ast_hash": "ac638409683f35962980cfd0de981f7a",
+    "semantic_hash": "ac638409683f35962980cfd0de981f7a"
+  },
+  "it/about.html": {
+    "mtime": 1796824150.7567623,
+    "seen": 1796836248.2625768,
+    "ast_hash": "fba5c1b0b67e6d5397cbf923de357dd6",
+    "semantic_hash": "fba5c1b0b67e6d5397cbf923de357dd6"
+  },
+  "it/dichiarazione-di-accessibilita.html": {
+    "mtime": 1788679378.984954,
+    "seen": 1796836248.262578,
+    "ast_hash": "f5491f5faa71bbd49c54623dc58e54fb",
+    "semantic_hash": "f5491f5faa71bbd49c54623dc58e54fb"
+  },
+  "it/index.html": {
+    "mtime": 1796825875.4793823,
+    "seen": 1796836248.262578,
+    "ast_hash": "a10c28cfa4f34be9cccf2d50ccfb3fc7",
+    "semantic_hash": "a10c28cfa4f34be9cccf2d50ccfb3fc7"
+  },
+  "it/legal-notices.html": {
+    "mtime": 1788680552.297854,
+    "seen": 1796836248.262579,
+    "ast_hash": "1db84aeed322d9b5390959eb94e672cc",
+    "semantic_hash": "1db84aeed322d9b5390959eb94e672cc"
+  },
+  "legal-notices.html": {
+    "mtime": 1788680552.2816925,
+    "seen": 1796836248.262579,
+    "ast_hash": "4eec0f423853c314fe444b8299c4d9dc",
+    "semantic_hash": "4eec0f423853c314fe444b8299c4d9dc"
+  },
+  "llms.txt": {
+    "mtime": 1796823712.623401,
+    "seen": 1796836248.26258,
+    "ast_hash": "758fde574043aa791200dbcc2b9bc2e7",
+    "semantic_hash": "758fde574043aa791200dbcc2b9bc2e7"
+  },
+  "pages/monitoring.html": {
+    "mtime": 1784823482.732746,
+    "seen": 1796836248.262581,
+    "ast_hash": "8b14de2ee4f8de64be589fe3f6ccd2a7",
+    "semantic_hash": "8b14de2ee4f8de64be589fe3f6ccd2a7"
+  },
+  "robots.txt": {
+    "mtime": 1784820113.4459608,
+    "seen": 1796836248.262581,
+    "ast_hash": "04a4c5af0b04a3051898714f7b70bc12",
+    "semantic_hash": "04a4c5af0b04a3051898714f7b70bc12"
+  }
+}
