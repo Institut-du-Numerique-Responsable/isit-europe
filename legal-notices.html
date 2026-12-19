@@ -21,7 +21,7 @@
     <!-- Preload critical assets -->
     <link rel="preload" href="fonts/open-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/open-sans-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/stylesheet.css">
+    <link rel="stylesheet" href="css/site.css?v=1">
     <link rel="preconnect" href="https://analytic.institutnr.org:8443">
 
     <!-- Open Graph -->
@@ -69,19 +69,20 @@
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
 
-  <nav class="lang-switcher" aria-label="Language">
-    <a href="/legal-notices.html" hreflang="en" lang="en" aria-current="true">EN</a>
-    <a href="/fr/legal-notices.html" hreflang="fr" lang="fr">FR</a>
-    <a href="/de/legal-notices.html" hreflang="de" lang="de">DE</a>
-    <a href="/it/legal-notices.html" hreflang="it" lang="it">IT</a>
-    <a href="/es/legal-notices.html" hreflang="es" lang="es">ES</a>
-  </nav>
-
-  <header class="large-content">
-    <h1 class="page-title">Legal Notices &amp; Privacy Policy</h1>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="/">ISIT Europe</a>
+      <nav class="langs" aria-label="Language"><a href="/legal-notices.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="/fr/legal-notices.html" hreflang="fr" lang="fr">FR</a><a href="/de/legal-notices.html" hreflang="de" lang="de">DE</a><a href="/it/legal-notices.html" hreflang="it" lang="it">IT</a><a href="/es/legal-notices.html" hreflang="es" lang="es">ES</a></nav>
+    </div>
   </header>
 
-  <div id="conteneur" class="single-col">
+  <div class="page-head">
+    <div class="wrap narrow">
+      <h1>Legal Notices &amp; Privacy Policy</h1>
+    </div>
+  </div>
+
+  <div class="wrap narrow page">
     <main id="main-content">
 
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -221,8 +222,9 @@
   </div>
 
   <footer>
-    <div class="footer-content">
-      <p>&copy; 2026 ISIT Europe · <a href="/legal-notices.html">Legal Notices &amp; Privacy Policy</a> · <a href="/cookies.html">Cookies</a> · <a href="/accessibility-declaration.html">Accessibility</a> · <a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></p>
+    <div class="wrap foot">
+      <p>&copy; 2026 ISIT Europe</p>
+      <nav class="foot-links"><a href="/legal-notices.html">Legal Notices &amp; Privacy Policy</a><a href="/cookies.html">Cookies</a><a href="/accessibility-declaration.html">Accessibility</a><a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></nav>
     </div>
   </footer>
 
