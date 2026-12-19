@@ -21,7 +21,7 @@
 
     <!-- Preload critical assets -->
     <link rel="preload" href="../fonts/open-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/stylesheet.css">
+    <link rel="stylesheet" href="../css/site.css?v=1">
     <link rel="preconnect" href="https://analytic.institutnr.org:8443">
 
     <!-- Open Graph -->
@@ -83,19 +83,20 @@
 <body>
   <a href="#main-content" class="skip-link">Aller au contenu</a>
 
-  <nav class="lang-switcher" aria-label="Langue">
-    <a href="/about.html" hreflang="en" lang="en">EN</a>
-    <a href="/fr/about.html" hreflang="fr" lang="fr" aria-current="true">FR</a>
-    <a href="/de/about.html" hreflang="de" lang="de">DE</a>
-    <a href="/it/about.html" hreflang="it" lang="it">IT</a>
-    <a href="/es/about.html" hreflang="es" lang="es">ES</a>
-  </nav>
-
-  <header class="large-content">
-    <h1 class="page-title">À propos du projet</h1>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="/fr/">ISIT Europe</a>
+      <nav class="langs" aria-label="Langue"><a href="/about.html" hreflang="en" lang="en">EN</a><a href="/fr/about.html" hreflang="fr" lang="fr" aria-current="true">FR</a><a href="/de/about.html" hreflang="de" lang="de">DE</a><a href="/it/about.html" hreflang="it" lang="it">IT</a><a href="/es/about.html" hreflang="es" lang="es">ES</a></nav>
+    </div>
   </header>
 
-  <div id="conteneur" class="single-col">
+  <div class="page-head">
+    <div class="wrap narrow">
+      <h1>À propos du projet</h1>
+    </div>
+  </div>
+
+  <div class="wrap narrow page">
     <main id="main-content">
 
       <nav class="breadcrumb" aria-label="Fil d'Ariane">
@@ -203,8 +204,9 @@
   </div>
 
   <footer>
-    <div class="footer-content">
-      <p>&copy; 2026 ISIT Europe · <a href="/fr/legal-notices.html">Mentions légales &amp; politique de confidentialité</a> · <a href="/fr/cookies.html">Cookies</a> · <a href="/fr/declaration-accessibilite.html">Accessibilité</a> · <a href="/fr/about.html">À propos</a> · <a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></p>
+    <div class="wrap foot">
+      <p>&copy; 2026 ISIT Europe</p>
+      <nav class="foot-links"><a href="/fr/legal-notices.html">Mentions légales &amp; politique de confidentialité</a><a href="/fr/cookies.html">Cookies</a><a href="/fr/declaration-accessibilite.html">Accessibilité</a><a href="/fr/about.html">À propos</a><a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></nav>
     </div>
   </footer>
 

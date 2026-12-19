@@ -21,7 +21,7 @@
 
     <!-- Preload critical assets -->
     <link rel="preload" href="../fonts/open-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/stylesheet.css">
+    <link rel="stylesheet" href="../css/site.css?v=1">
     <link rel="preconnect" href="https://analytic.institutnr.org:8443">
 
     <!-- Open Graph -->
@@ -71,19 +71,20 @@
 <body>
   <a href="#main-content" class="skip-link">Zum Inhalt springen</a>
 
-  <nav class="lang-switcher" aria-label="Sprache">
-    <a href="/accessibility-declaration.html" hreflang="en" lang="en">EN</a>
-    <a href="/fr/declaration-accessibilite.html" hreflang="fr" lang="fr">FR</a>
-    <a href="/de/barrierefreiheitserklaerung.html" hreflang="de" lang="de" aria-current="true">DE</a>
-    <a href="/it/dichiarazione-di-accessibilita.html" hreflang="it" lang="it">IT</a>
-    <a href="/es/declaracion-de-accesibilidad.html" hreflang="es" lang="es">ES</a>
-  </nav>
-
-  <header class="large-content">
-    <h1 class="page-title">Barrierefreiheitserklärung</h1>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="/de/">ISIT Europe</a>
+      <nav class="langs" aria-label="Sprache"><a href="/accessibility-declaration.html" hreflang="en" lang="en">EN</a><a href="/fr/declaration-accessibilite.html" hreflang="fr" lang="fr">FR</a><a href="/de/barrierefreiheitserklaerung.html" hreflang="de" lang="de" aria-current="true">DE</a><a href="/it/dichiarazione-di-accessibilita.html" hreflang="it" lang="it">IT</a><a href="/es/declaracion-de-accesibilidad.html" hreflang="es" lang="es">ES</a></nav>
+    </div>
   </header>
 
-  <div id="conteneur" class="single-col">
+  <div class="page-head">
+    <div class="wrap narrow">
+      <h1>Barrierefreiheitserklärung</h1>
+    </div>
+  </div>
+
+  <div class="wrap narrow page">
     <main id="main-content">
 
       <nav class="breadcrumb" aria-label="Brotkrümelnavigation">
@@ -115,7 +116,7 @@
 
       <section>
         <h2>Erstellung dieser Erklärung</h2>
-        <p>Diese Erklärung wurde am <strong>23. Juli 2026</strong> erstellt.</p>
+        <p>Diese Erklärung wurde am <strong>23. Juli 2026</strong> erstellt. Sie wurde am <strong>19. Dezember 2026</strong> nach der Neugestaltung der Website aktualisiert: Die Kontrastverhältnisse der neuen Farbpaare wurden neu berechnet (von 4,81:1 bis 14,82:1), jeder Projektlink trägt nun den Namen des Projekts, und die häufigen Fragen verwenden native, per Tastatur bedienbare Aufklappblöcke.</p>
         <h3>Verwendete Technologien</h3>
         <ul>
           <li>HTML5</li>
@@ -140,13 +141,14 @@
         </ul>
       </section>
 
-      <p class="legal-update"><em>Letzte Aktualisierung: 23. Juli 2026</em></p>
+      <p class="legal-update"><em>Letzte Aktualisierung: 19. Dezember 2026</em></p>
     </main>
   </div>
 
   <footer>
-    <div class="footer-content">
-      <p>&copy; 2026 ISIT Europe · <a href="/de/legal-notices.html">Impressum &amp; Datenschutzerklärung</a> · <a href="/de/cookies.html">Cookies</a> · <a href="/de/barrierefreiheitserklaerung.html">Barrierefreiheit</a> · <a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></p>
+    <div class="wrap foot">
+      <p>&copy; 2026 ISIT Europe</p>
+      <nav class="foot-links"><a href="/de/legal-notices.html">Impressum &amp; Datenschutzerklärung</a><a href="/de/cookies.html">Cookies</a><a href="/de/barrierefreiheitserklaerung.html">Barrierefreiheit</a><a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></nav>
     </div>
   </footer>
 

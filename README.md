@@ -62,7 +62,8 @@ isit-europe/
 ├── llms.txt                          # Plain-text summary for AI/LLM crawlers (GPTBot, ClaudeBot, PerplexityBot…)
 ├── .htaccess                         # Apache: HTTPS, security headers, cache, gzip/brotli, language auto-redirect, CSP
 ├── css/
-│   └── stylesheet.css                # Main stylesheet (includes self-hosted font declarations)
+│   ├── site.css                      # Stylesheet of all public pages (includes self-hosted font declarations)
+│   └── stylesheet.css                # Legacy stylesheet, still used by the monitoring dashboard
 ├── js/
 │   └── matomo.js                     # Cookieless Matomo analytics loader (external, CSP script-src 'self')
 ├── fonts/                            # Self-hosted Open Sans (GDPR compliant, no Google Fonts)
@@ -105,6 +106,7 @@ isit-europe/
 - HTTP/HTTPS redirect (`301`)
 - gzip + brotli compression
 - 1-year `immutable` cache on PNG, CSS, woff2
+- Pages load `css/site.css?v=N`: raise `N` in every page whenever the stylesheet changes, otherwise returning visitors keep the cached copy
 - HTML served `no-cache, must-revalidate`
 - Images: `width` / `height` attributes (no CLS), `fetchpriority="high"`, `decoding="async"`
 - PNG logos quantised to 128 colours, ~7-25 KB each

@@ -22,7 +22,7 @@
     <!-- Preload critical assets -->
     <link rel="preload" href="../fonts/open-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/open-sans-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/stylesheet.css">
+    <link rel="stylesheet" href="../css/site.css?v=1">
     <link rel="preconnect" href="https://analytic.institutnr.org:8443">
 
     <!-- Open Graph -->
@@ -73,19 +73,20 @@
 <body>
   <a href="#main-content" class="skip-link">Vai al contenuto</a>
 
-  <nav class="lang-switcher" aria-label="Lingua">
-    <a href="/cookies.html" hreflang="en" lang="en">EN</a>
-    <a href="/fr/cookies.html" hreflang="fr" lang="fr">FR</a>
-    <a href="/de/cookies.html" hreflang="de" lang="de">DE</a>
-    <a href="/it/cookies.html" hreflang="it" lang="it" aria-current="true">IT</a>
-    <a href="/es/cookies.html" hreflang="es" lang="es">ES</a>
-  </nav>
-
-  <header class="large-content">
-    <h1 class="page-title">Politica sui cookie</h1>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="/it/">ISIT Europe</a>
+      <nav class="langs" aria-label="Lingua"><a href="/cookies.html" hreflang="en" lang="en">EN</a><a href="/fr/cookies.html" hreflang="fr" lang="fr">FR</a><a href="/de/cookies.html" hreflang="de" lang="de">DE</a><a href="/it/cookies.html" hreflang="it" lang="it" aria-current="true">IT</a><a href="/es/cookies.html" hreflang="es" lang="es">ES</a></nav>
+    </div>
   </header>
 
-  <div id="conteneur" class="single-col">
+  <div class="page-head">
+    <div class="wrap narrow">
+      <h1>Politica sui cookie</h1>
+    </div>
+  </div>
+
+  <div class="wrap narrow page">
     <main id="main-content">
 
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -137,8 +138,9 @@
   </div>
 
   <footer>
-    <div class="footer-content">
-      <p>&copy; 2026 ISIT Europe · <a href="/it/legal-notices.html">Note legali &amp; informativa sulla privacy</a> · <a href="/it/cookies.html">Cookie</a> · <a href="/it/dichiarazione-di-accessibilita.html">Accessibilità</a> · <a href="/it/about.html">Chi siamo</a> · <a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></p>
+    <div class="wrap foot">
+      <p>&copy; 2026 ISIT Europe</p>
+      <nav class="foot-links"><a href="/it/legal-notices.html">Note legali &amp; informativa sulla privacy</a><a href="/it/cookies.html">Cookie</a><a href="/it/dichiarazione-di-accessibilita.html">Accessibilità</a><a href="/it/about.html">Chi siamo</a><a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></nav>
     </div>
   </footer>
 

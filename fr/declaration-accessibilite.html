@@ -21,7 +21,7 @@
 
     <!-- Preload critical assets -->
     <link rel="preload" href="../fonts/open-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/stylesheet.css">
+    <link rel="stylesheet" href="../css/site.css?v=1">
     <link rel="preconnect" href="https://analytic.institutnr.org:8443">
 
     <!-- Open Graph -->
@@ -71,19 +71,20 @@
 <body>
   <a href="#main-content" class="skip-link">Aller au contenu</a>
 
-  <nav class="lang-switcher" aria-label="Langue">
-    <a href="/accessibility-declaration.html" hreflang="en" lang="en">EN</a>
-    <a href="/fr/declaration-accessibilite.html" hreflang="fr" lang="fr" aria-current="true">FR</a>
-    <a href="/de/barrierefreiheitserklaerung.html" hreflang="de" lang="de">DE</a>
-    <a href="/it/dichiarazione-di-accessibilita.html" hreflang="it" lang="it">IT</a>
-    <a href="/es/declaracion-de-accesibilidad.html" hreflang="es" lang="es">ES</a>
-  </nav>
-
-  <header class="large-content">
-    <h1 class="page-title">Déclaration d'accessibilité</h1>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="/fr/">ISIT Europe</a>
+      <nav class="langs" aria-label="Langue"><a href="/accessibility-declaration.html" hreflang="en" lang="en">EN</a><a href="/fr/declaration-accessibilite.html" hreflang="fr" lang="fr" aria-current="true">FR</a><a href="/de/barrierefreiheitserklaerung.html" hreflang="de" lang="de">DE</a><a href="/it/dichiarazione-di-accessibilita.html" hreflang="it" lang="it">IT</a><a href="/es/declaracion-de-accesibilidad.html" hreflang="es" lang="es">ES</a></nav>
+    </div>
   </header>
 
-  <div id="conteneur" class="single-col">
+  <div class="page-head">
+    <div class="wrap narrow">
+      <h1>Déclaration d'accessibilité</h1>
+    </div>
+  </div>
+
+  <div class="wrap narrow page">
     <main id="main-content">
 
       <nav class="breadcrumb" aria-label="Fil d'Ariane">
@@ -119,7 +120,7 @@
 
       <section>
         <h2>Établissement de cette déclaration d'accessibilité</h2>
-        <p>Cette déclaration a été établie le <strong>23 juillet 2026</strong>.</p>
+        <p>Cette déclaration a été établie le <strong>23 juillet 2026</strong>. Elle a été mise à jour le <strong>19 décembre 2026</strong>, après la nouvelle mise en page du site : les rapports de contraste des nouvelles paires de couleurs ont été recalculés (de 4,81:1 à 14,82:1), chaque lien de projet porte désormais le nom du projet, et les questions fréquentes utilisent des blocs dépliables natifs, utilisables au clavier.</p>
 
         <h3>Technologies utilisées pour la réalisation du site</h3>
         <ul>
@@ -168,13 +169,14 @@
         </ul>
       </section>
 
-      <p class="legal-update"><em>Dernière mise à jour : 23 juillet 2026</em></p>
+      <p class="legal-update"><em>Dernière mise à jour : 19 décembre 2026</em></p>
     </main>
   </div>
 
   <footer>
-    <div class="footer-content">
-      <p>&copy; 2026 ISIT Europe · <a href="/fr/legal-notices.html">Mentions légales &amp; politique de confidentialité</a> · <a href="/fr/cookies.html">Cookies</a> · <a href="/fr/declaration-accessibilite.html">Accessibilité</a> · <a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></p>
+    <div class="wrap foot">
+      <p>&copy; 2026 ISIT Europe</p>
+      <nav class="foot-links"><a href="/fr/legal-notices.html">Mentions légales &amp; politique de confidentialité</a><a href="/fr/cookies.html">Cookies</a><a href="/fr/declaration-accessibilite.html">Accessibilité</a><a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></nav>
     </div>
   </footer>
 
