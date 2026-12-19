@@ -22,7 +22,7 @@
     <!-- Preload critical assets -->
     <link rel="preload" href="../fonts/open-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/open-sans-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/stylesheet.css">
+    <link rel="stylesheet" href="../css/home.css">
     <link rel="preconnect" href="https://analytic.institutnr.org:8443">
 
     <!-- Open Graph -->
@@ -268,167 +268,198 @@
 <body>
   <a href="#main-content" class="skip-link">Ir al contenido</a>
 
-  <nav class="lang-switcher" aria-label="Idioma">
-    <a href="/?lang=en" hreflang="en" lang="en">EN</a>
-    <a href="/fr/" hreflang="fr" lang="fr">FR</a>
-    <a href="/de/" hreflang="de" lang="de">DE</a>
-    <a href="/it/" hreflang="it" lang="it">IT</a>
-    <a href="/es/" hreflang="es" lang="es" aria-current="true">ES</a>
-  </nav>
-
-  <header class="large-content">
-    <h1>Institutos europeos de IT Sostenible</h1>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="/es/">ISIT Europe</a>
+      <nav class="sections" aria-label="Secciones de la página"><a href="#network">La red</a><a href="#projects">Nuestros proyectos</a><a href="#faq">Preguntas frecuentes</a></nav>
+      <nav class="langs" aria-label="Idioma"><a href="/?lang=en" hreflang="en" lang="en">EN</a><a href="/fr/" hreflang="fr" lang="fr">FR</a><a href="/de/" hreflang="de" lang="de">DE</a><a href="/it/" hreflang="it" lang="it">IT</a><a href="/es/" hreflang="es" lang="es" aria-current="true">ES</a></nav>
+    </div>
   </header>
 
-  <div id="conteneur">
-    <main id="main-content">
-      <div class="logos">
-        <a class="logo-link" href="https://isit-be.org" target="_blank" rel="noopener noreferrer" title="Acceder al sitio ISIT Belgium - se abre en nueva pestaña"><picture><source srcset="../logos-resized/isit-be.avif" type="image/avif"><source srcset="../logos-resized/isit-be.webp" type="image/webp"><img class="isit-logo" src="../logos-resized/isit-be.png" alt="ISIT Belgium" width="212" height="60" fetchpriority="high" decoding="async" /></picture></a>
-        <a class="logo-link" href="https://institutnr.org" target="_blank" rel="noopener noreferrer" title="Acceder al sitio INR France - se abre en nueva pestaña"><picture><source srcset="../logos-resized/inr-fr.avif" type="image/avif"><source srcset="../logos-resized/inr-fr.webp" type="image/webp"><img class="isit-logo" src="../logos-resized/inr-fr.png" alt="INR France" width="195" height="60" fetchpriority="high" decoding="async" /></picture></a>
-        <a class="logo-link" href="https://isit-ch.org/" target="_blank" rel="noopener noreferrer" title="Acceder al sitio ISIT Switzerland - se abre en nueva pestaña"><picture><source srcset="../logos-resized/isit-ch.avif" type="image/avif"><source srcset="../logos-resized/isit-ch.webp" type="image/webp"><img class="isit-logo" src="../logos-resized/isit-ch.png" alt="ISIT Switzerland" width="214" height="60" fetchpriority="high" decoding="async" /></picture></a>
+  <main id="main-content">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Institutos europeos de IT Sostenible</h1>
+        <p class="lead">Tres asociaciones independientes, en Bélgica, Francia y Suiza, ayudan a más de 290 organizaciones a reducir la huella ambiental y social de su tecnología digital.</p>
       </div>
-      <h2>Propósito de la IT Sostenible</h2>
-      <p>
-        Repensar las tecnologías digitales tiene como objetivo construir un mundo digital sostenible para el planeta, beneficioso para el mayor número de personas, con una distribución equitativa del valor creado. Este principio se basa en las 3P, los tres pilares de la IT Sostenible: People, Planet, Prosperity (Personas, Planeta, Prosperidad).
-      </p>
-      <h2>Quiénes somos</h2>
-      <p>
-        El objetivo de ISIT Europe es reunir empresas, organizaciones e individuos, y ayudarles a llevar a cabo su transición digital reduciendo la huella ambiental y social de sus servicios y usos digitales. Gracias al apoyo de nuestros miembros y de las autoridades públicas, promovemos tecnologías y servicios digitales más sostenibles, inclusivos y éticos.
-      </p>
-      <p>
-        El proyecto nació en Francia en 2014 con un grupo de grandes empresas que querían trabajar en la huella ambiental de las tecnologías digitales (Green IT). En 2018 se creó en Francia la asociación Institut du Numérique Responsable. La red está compuesta hoy por tres asociaciones sin ánimo de lucro en Bélgica, Francia y Suiza. Más de 290 organizaciones (grandes empresas, pymes, administraciones locales, escuelas, universidades, ONG) son miembros de esta red.
-      </p>
-    </main>
-    <aside id="side-content">
-      <div class="square-content">
-        <h3>ISIT Belgium</h3>
-        <p>
-          El Instituto belga de IT Sostenible es un think and do tank fundado en 2020, basado en su equivalente francés el INR. ISIT BE cuenta con más de 80 miembros.
-        </p>
-        <a href="https://isit-be.org" target="_blank" rel="noopener noreferrer" title="Acceder al sitio ISIT Belgium - nueva pestaña">&rsaquo; Más información</a>
-      </div>
-      <div class="square-content">
-        <h3>INR France</h3>
-        <p>
-          Creado en 2018, el INR France cuenta con más de 170 miembros y cuenta con el apoyo de la Región Nouvelle-Aquitaine, la ADEME, el Ministerio de Transición Ecológica y la Dirección Interministerial Digital.
-        </p>
-        <a href="https://institutnr.org" target="_blank" rel="noopener noreferrer" title="Acceder al sitio INR France - nueva pestaña">&rsaquo; Más información</a>
-      </div>
-      <div class="square-content">
-        <h3>ISIT Switzerland</h3>
-        <p>
-          El Instituto suizo de IT Sostenible es una asociación sin ánimo de lucro fundada en 2021 en colaboración con el INR francés y el ISIT belga. ISIT Switzerland está presente en la Suiza francófona y tiene previsto extender su acción a todo el país. La asociación cuenta con 40 miembros.
-        </p>
-        <a href="https://isit-ch.org/" target="_blank" rel="noopener noreferrer" title="Acceder al sitio ISIT Switzerland - nueva pestaña">&rsaquo; Más información</a>
-      </div>
-    </aside>
-  </div>
+    </section>
 
-  <div class="large-content">
-    <h2>Nuestros proyectos</h2>
-    <div id="projects">
-      <div class="one-project">
-        <h3>WeNR</h3>
-        <p>Esta herramienta permite a cualquier tipo de organización medir la huella de su sistema de información, analizar dónde se producen los impactos y medir su nivel de madurez en IT Sostenible, basándose en el tríptico Personas-Planeta-Prosperidad.</p>
-        <a href="https://wenr.isit-europe.org/" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
+    <section id="network" class="band">
+      <div class="wrap">
+        <h2>La red</h2>
+        <ul class="institutes">
+          <li>
+            <div class="logo"><picture><source srcset="../logos-resized/isit-be.avif" type="image/avif"><source srcset="../logos-resized/isit-be.webp" type="image/webp"><img src="../logos-resized/isit-be.png" alt="" width="212" height="60" fetchpriority="high" decoding="async" /></picture></div>
+            <h3>ISIT Belgium</h3>
+            <p>El Instituto belga de IT Sostenible es un think and do tank fundado en 2020, basado en su equivalente francés el INR. ISIT BE cuenta con más de 80 miembros.</p>
+            <a href="https://isit-be.org" target="_blank" rel="noopener noreferrer">Sitio de ISIT Belgium<span class="sr"> (se abre en una pestaña nueva)</span></a>
+          </li>
+          <li>
+            <div class="logo"><picture><source srcset="../logos-resized/inr-fr.avif" type="image/avif"><source srcset="../logos-resized/inr-fr.webp" type="image/webp"><img src="../logos-resized/inr-fr.png" alt="" width="195" height="60" fetchpriority="high" decoding="async" /></picture></div>
+            <h3>INR France</h3>
+            <p>Creado en 2018, el INR France cuenta con más de 170 miembros y cuenta con el apoyo de la Región Nouvelle-Aquitaine, la ADEME, el Ministerio de Transición Ecológica y la Dirección Interministerial Digital.</p>
+            <a href="https://institutnr.org" target="_blank" rel="noopener noreferrer">Sitio de INR France<span class="sr"> (se abre en una pestaña nueva)</span></a>
+          </li>
+          <li>
+            <div class="logo"><picture><source srcset="../logos-resized/isit-ch.avif" type="image/avif"><source srcset="../logos-resized/isit-ch.webp" type="image/webp"><img src="../logos-resized/isit-ch.png" alt="" width="214" height="60" fetchpriority="high" decoding="async" /></picture></div>
+            <h3>ISIT Switzerland</h3>
+            <p>El Instituto suizo de IT Sostenible es una asociación sin ánimo de lucro fundada en 2021 en colaboración con el INR francés y el ISIT belga. ISIT Switzerland está presente en la Suiza francófona y tiene previsto extender su acción a todo el país. La asociación cuenta con 40 miembros.</p>
+            <a href="https://isit-ch.org/" target="_blank" rel="noopener noreferrer">Sitio de ISIT Switzerland<span class="sr"> (se abre en una pestaña nueva)</span></a>
+          </li>
+        </ul>
       </div>
-      <div class="one-project">
-        <h3>MOOC de IT Sostenible</h3>
-        <p>El MOOC de IT Sostenible consta de 4h30 de contenido en vídeo, texto e interactivo. Ofrece conocimientos teóricos para dominar los fundamentos del enfoque de IT Sostenible.</p>
-        <a href="https://www.academie-nr.org" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-      <div class="one-project">
-        <h3>Certificado de IT Sostenible</h3>
-        <p>Al finalizar el MOOC, existe la posibilidad de realizar un examen en forma de preguntas de opción múltiple en línea para obtener el Certificado de Conocimiento de IT Sostenible, que acredita el dominio de los conocimientos fundamentales del enfoque de IT Sostenible.</p>
-        <a href="https://institutnr.org/sustainable-it-certificate-of-knowledge" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-      <div class="one-project">
-        <h3>Carta de IT Sostenible</h3>
-        <p>La carta resume los compromisos adquiridos por el signatario para avanzar hacia un enfoque de IT más Sostenible. Aunque este enfoque no está sujeto a auditoría, compromete a cada signatario, de forma pública, a hacer todo lo posible para adoptar una estrategia de IT Sostenible.</p>
-        <a href="https://charter.isit-europe.org" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-      <div class="one-project">
-        <h3>Sello de IT Sostenible</h3>
-        <p>El sello de IT Sostenible, creado por el INR francés, es un factor de validación del enfoque global de IT Sostenible de la organización y de la motivación de los equipos de TI. El Sello de IT Sostenible demuestra el profesionalismo de la implementación de IT Sostenible, por lo que el proceso de certificación es bastante exigente.</p>
-        <a href="https://isit-be.org/the-sustainable-it-label" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-      <div class="one-project last-line">
-        <h3>Myimpact</h3>
-        <p>Para arrojar luz sobre los impactos vinculados a nuestro sobreconsumo de tecnología digital, el ISIT ha creado una calculadora que permite calcular de forma sencilla nuestro impacto digital profesional.</p>
-        <a href="https://myimpact.isit-europe.org" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-      <div class="one-project">
-        <h3>Manual de diseño de servicios digitales sostenibles</h3>
-        <p>La ambición es permitir al mayor número de organizaciones adquirir los métodos adecuados para desarrollar servicios digitales de forma responsable, respondiendo a los retos de Personas, Planeta y Prosperidad. Este marco de referencia, el GR491, reúne 61 recomendaciones y 516 criterios en 8 familias que siguen un proyecto de diseño de servicios digitales.</p>
-        <a href="https://gr491.isit-europe.org/en" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-      <div class="one-project">
-        <h3>Directorio de expertos digitales</h3>
-        <p>La red ISIT en Europa pone en marcha el directorio de expertos en IT Sostenible. Esta herramienta tiene como objetivo facilitar la búsqueda de perfiles cualificados capaces de apoyar la estructuración y el desarrollo del enfoque de IT Sostenible de las organizaciones.</p>
-        <a href="https://experts.isit-europe.org" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-      <div class="one-project">
-        <h3>Green Claude</h3>
-        <p>Skill de ecodiseño para Claude Code: el asistente aplica las reglas del digital responsable mientras escribe el código, cuando las decisiones aún no cuestan nada. 131 reglas generales, 137 reglas para 24 lenguajes y frameworks, 30 reglas de sobriedad en tokens y una herramienta de auditoría local. Fuentes: RGESN, GR491, Green Software Foundation y W3C.</p>
-        <a href="https://institut-du-numerique-responsable.github.io/green-claude/" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-      <div class="one-project">
-        <h3>Green Codex</h3>
-        <p>Skill para Codex que aplica el digital responsable durante el diseño, el desarrollo, la revisión y la auditoría de software y servicios digitales. Convierte el RGESN, el GR491, Opquast y el RGAA en un método de trabajo y añade reglas de sobriedad en tokens para los agentes de desarrollo.</p>
-        <a href="https://institut-du-numerique-responsable.github.io/green-codex/" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-      <div class="one-project">
-        <h3>Green Vibe</h3>
-        <p>Plugin de digital responsable para Mistral Vibe: 312 reglas sobre Green IT, IT for Green, IT for Social y Social for IT, más la sobriedad en tokens. El agente escribe un código más sobrio, accesible y fiable, comprueba el resultado con una auditoría determinista y genera un informe pedagógico.</p>
-        <a href="https://github.com/Institut-du-Numerique-Responsable/green-vibe" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-      <div class="one-project">
-        <h3>Open source en GitHub</h3>
-        <p>Una página presenta nuestros 25 repositorios open source en seis idiomas: skills para asistentes de IA de código, medición de impacto, auditoría, arquitectura y compras responsables. El código fuente de este sitio forma parte de ellos.</p>
-        <a href="https://institut-du-numerique-responsable.github.io/es/" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-      <div class="one-project">
-        <h3>Perf Sentinel</h3>
-        <p>Perf Sentinel es una herramienta open source ligera y políglota. Detecta en las trazas de ejecución los antipatrones de rendimiento (consultas N+1, llamadas redundantes, entradas y salidas lentas) y cuantifica su impacto de carbono. Un plugin de Claude Code la integra en las pruebas de integración, antes de producción.</p>
-        <a href="https://perf-sentinel.dev/" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-      <div class="one-project">
-        <h3>Cláusulas de Digital Responsable</h3>
-        <p>Elaborado por el INR y la FTCC, este repertorio reúne 102 cláusulas tipo para integrar el digital responsable en las compras de TI: RFI/RFP, pliegos y contratos. Se publica en Markdown, libro Excel y sitio web, con licencia CC BY 4.0. Contenido en francés.</p>
-        <a href="https://institutnr.org/clausier-numerique-ecoresponsable" target="_blank" rel="noopener noreferrer" title="Explorar - enlace a nueva pestaña">Explorar el proyecto</a>
-      </div>
-    </div>
-  </div>
+    </section>
 
-  <div class="social-sharing" role="region" aria-label="Compartir esta página en redes sociales">
-    <a href="https://www.facebook.com/sharer/sharer.php?u=https://isit-europe.org/es/" target="_blank" rel="noopener noreferrer" aria-label="Compartir en Facebook">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 9H15V6.5h-1.5C11.6 6.5 10 8.1 10 10.1V12H8v3h2v6h3v-6h2.2l.8-3H13v-1.6c0-.6.4-1.4 1.5-1.4z"/></svg>
-    </a>
-    <a href="https://twitter.com/intent/tweet?url=https://isit-europe.org/es/&text=ISIT%20Europe%20-%20La%20red%20europea%20de%20Institutos%20de%20IT%20Sostenible" target="_blank" rel="noopener noreferrer" aria-label="Compartir en X (Twitter)">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>
-    </a>
-    <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://isit-europe.org/es/&title=ISIT%20Europe" target="_blank" rel="noopener noreferrer" aria-label="Compartir en LinkedIn">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.94 8.5H4.56V19h2.38V8.5zM5.75 4.5a1.38 1.38 0 100 2.75 1.38 1.38 0 000-2.75zM19.44 19h-2.38v-5.4c0-1.29-.46-2.17-1.6-2.17-.87 0-1.39.59-1.62 1.15-.08.2-.1.48-.1.76V19h-2.38s.03-9.53 0-10.5h2.38v1.49c.32-.49.88-1.19 2.14-1.19 1.56 0 2.73 1.02 2.73 3.2V19z"/></svg>
-    </a>
-  </div>
+    <section class="wrap two">
+      <div>
+        <h2>Propósito de la IT Sostenible</h2>
+        <p>Repensar las tecnologías digitales tiene como objetivo construir un mundo digital sostenible para el planeta, beneficioso para el mayor número de personas, con una distribución equitativa del valor creado. Este principio se basa en las 3P, los tres pilares de la IT Sostenible: People, Planet, Prosperity (Personas, Planeta, Prosperidad).</p>
+      </div>
+      <div>
+        <h2>Quiénes somos</h2>
+        <p>El objetivo de ISIT Europe es reunir empresas, organizaciones e individuos, y ayudarles a llevar a cabo su transición digital reduciendo la huella ambiental y social de sus servicios y usos digitales. Gracias al apoyo de nuestros miembros y de las autoridades públicas, promovemos tecnologías y servicios digitales más sostenibles, inclusivos y éticos.</p>
+        <p>El proyecto nació en Francia en 2014 con un grupo de grandes empresas que querían trabajar en la huella ambiental de las tecnologías digitales (Green IT). En 2018 se creó en Francia la asociación Institut du Numérique Responsable. La red está compuesta hoy por tres asociaciones sin ánimo de lucro en Bélgica, Francia y Suiza. Más de 290 organizaciones (grandes empresas, pymes, administraciones locales, escuelas, universidades, ONG) son miembros de esta red.</p>
+      </div>
+    </section>
 
-  <div class="large-content" id="faq">
-    <h2>Preguntas frecuentes</h2>
-    <h3>¿Qué es ISIT Europe?</h3>
-    <p>ISIT Europe es la red europea de Institutos de Digital Responsable (Sustainable IT). Reúne tres asociaciones independientes sin ánimo de lucro: INR Francia (creado en 2018), ISIT Belgium (2020) e ISIT Switzerland (2021). Más de 290 organizaciones son miembros: grandes empresas, pymes, administraciones locales, escuelas, universidades y ONG.</p>
-    <h3>¿Qué es el digital responsable?</h3>
-    <p>El digital responsable es un enfoque que reduce la huella ambiental y social de la tecnología digital. Se apoya en tres pilares, las 3P: People (servicios inclusivos, accesibles y éticos), Planet (una huella ambiental menor) y Prosperity (un reparto justo del valor creado).</p>
-    <h3>¿Cómo mide una organización su huella digital?</h3>
-    <p>WeNR es una evaluación anual gratuita. Mide la huella del sistema de información de una organización y su madurez en digital responsable según los ejes People, Planet y Prosperity. Para una persona en su trabajo, la calculadora Myimpact estima la huella digital profesional.</p>
-    <h3>¿Qué recursos gratuitos publica la red?</h3>
-    <p>La red publica el MOOC de Digital Responsable (4 h 30 de vídeos, textos y contenidos interactivos), el referencial GR491 (61 recomendaciones y 516 criterios en 8 familias), la Carta de Digital Responsable y 25 repositorios open source, entre ellos skills de ecodiseño para asistentes de IA de código.</p>
-    <h3>¿Cómo se une una organización a la red?</h3>
-    <p>Una organización se adhiere al instituto de su país: el INR en Francia, ISIT Belgium en Bélgica o ISIT Switzerland en Suiza. Cada instituto es una asociación independiente con sus propios socios. Firmar la Carta de Digital Responsable es un primer compromiso público.</p>
-  </div>
+    <section id="projects" class="wrap">
+      <h2>Nuestros proyectos</h2>
+      <p class="intro">Catorce proyectos, ordenados por necesidad.</p>
+      <div class="group">
+        <div class="group-title">
+          <h3>Medir</h3>
+          <p>Saber dónde están los impactos antes de actuar.</p>
+        </div>
+        <ul class="project-list">
+          <li>
+            <h4><a href="https://wenr.isit-europe.org/" target="_blank" rel="noopener noreferrer">WeNR<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>Esta herramienta permite a cualquier tipo de organización medir la huella de su sistema de información, analizar dónde se producen los impactos y medir su nivel de madurez en IT Sostenible, basándose en el tríptico Personas-Planeta-Prosperidad.</p>
+          </li>
+          <li>
+            <h4><a href="https://myimpact.isit-europe.org" target="_blank" rel="noopener noreferrer">Myimpact<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>Para arrojar luz sobre los impactos vinculados a nuestro sobreconsumo de tecnología digital, el ISIT ha creado una calculadora que permite calcular de forma sencilla nuestro impacto digital profesional.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="group">
+        <div class="group-title">
+          <h3>Formarse</h3>
+          <p>Adquirir los fundamentos y acreditarlos.</p>
+        </div>
+        <ul class="project-list">
+          <li>
+            <h4><a href="https://www.academie-nr.org" target="_blank" rel="noopener noreferrer">MOOC de IT Sostenible<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>El MOOC de IT Sostenible consta de 4h30 de contenido en vídeo, texto e interactivo. Ofrece conocimientos teóricos para dominar los fundamentos del enfoque de IT Sostenible.</p>
+          </li>
+          <li>
+            <h4><a href="https://institutnr.org/sustainable-it-certificate-of-knowledge" target="_blank" rel="noopener noreferrer">Certificado de IT Sostenible<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>Al finalizar el MOOC, existe la posibilidad de realizar un examen en forma de preguntas de opción múltiple en línea para obtener el Certificado de Conocimiento de IT Sostenible, que acredita el dominio de los conocimientos fundamentales del enfoque de IT Sostenible.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="group">
+        <div class="group-title">
+          <h3>Comprometerse</h3>
+          <p>Hacer público el enfoque y después validarlo.</p>
+        </div>
+        <ul class="project-list">
+          <li>
+            <h4><a href="https://charter.isit-europe.org" target="_blank" rel="noopener noreferrer">Carta de IT Sostenible<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>La carta resume los compromisos adquiridos por el signatario para avanzar hacia un enfoque de IT más Sostenible. Aunque este enfoque no está sujeto a auditoría, compromete a cada signatario, de forma pública, a hacer todo lo posible para adoptar una estrategia de IT Sostenible.</p>
+          </li>
+          <li>
+            <h4><a href="https://isit-be.org/the-sustainable-it-label" target="_blank" rel="noopener noreferrer">Sello de IT Sostenible<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>El sello de IT Sostenible, creado por el INR francés, es un factor de validación del enfoque global de IT Sostenible de la organización y de la motivación de los equipos de TI. El Sello de IT Sostenible demuestra el profesionalismo de la implementación de IT Sostenible, por lo que el proceso de certificación es bastante exigente.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="group">
+        <div class="group-title">
+          <h3>Diseñar y comprar</h3>
+          <p>Aplicar el enfoque a los proyectos y a los contratos.</p>
+        </div>
+        <ul class="project-list">
+          <li>
+            <h4><a href="https://gr491.isit-europe.org/en" target="_blank" rel="noopener noreferrer">Manual de diseño de servicios digitales sostenibles<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>La ambición es permitir al mayor número de organizaciones adquirir los métodos adecuados para desarrollar servicios digitales de forma responsable, respondiendo a los retos de Personas, Planeta y Prosperidad. Este marco de referencia, el GR491, reúne 61 recomendaciones y 516 criterios en 8 familias que siguen un proyecto de diseño de servicios digitales.</p>
+          </li>
+          <li>
+            <h4><a href="https://institutnr.org/clausier-numerique-ecoresponsable" target="_blank" rel="noopener noreferrer">Cláusulas de Digital Responsable<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>Elaborado por el INR y la FTCC, este repertorio reúne 102 cláusulas tipo para integrar el digital responsable en las compras de TI: RFI/RFP, pliegos y contratos. Se publica en Markdown, libro Excel y sitio web, con licencia CC BY 4.0. Contenido en francés.</p>
+          </li>
+          <li>
+            <h4><a href="https://experts.isit-europe.org" target="_blank" rel="noopener noreferrer">Directorio de expertos digitales<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>La red ISIT en Europa pone en marcha el directorio de expertos en IT Sostenible. Esta herramienta tiene como objetivo facilitar la búsqueda de perfiles cualificados capaces de apoyar la estructuración y el desarrollo del enfoque de IT Sostenible de las organizaciones.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="group">
+        <div class="group-title">
+          <h3>Desarrollar</h3>
+          <p>Escribir código sobrio con un asistente de IA.</p>
+        </div>
+        <ul class="project-list">
+          <li>
+            <h4><a href="https://institut-du-numerique-responsable.github.io/green-claude/" target="_blank" rel="noopener noreferrer">Green Claude<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>Skill de ecodiseño para Claude Code: el asistente aplica las reglas del digital responsable mientras escribe el código, cuando las decisiones aún no cuestan nada. 131 reglas generales, 137 reglas para 24 lenguajes y frameworks, 30 reglas de sobriedad en tokens y una herramienta de auditoría local. Fuentes: RGESN, GR491, Green Software Foundation y W3C.</p>
+          </li>
+          <li>
+            <h4><a href="https://institut-du-numerique-responsable.github.io/green-codex/" target="_blank" rel="noopener noreferrer">Green Codex<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>Skill para Codex que aplica el digital responsable durante el diseño, el desarrollo, la revisión y la auditoría de software y servicios digitales. Convierte el RGESN, el GR491, Opquast y el RGAA en un método de trabajo y añade reglas de sobriedad en tokens para los agentes de desarrollo.</p>
+          </li>
+          <li>
+            <h4><a href="https://github.com/Institut-du-Numerique-Responsable/green-vibe" target="_blank" rel="noopener noreferrer">Green Vibe<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>Plugin de digital responsable para Mistral Vibe: 312 reglas sobre Green IT, IT for Green, IT for Social y Social for IT, más la sobriedad en tokens. El agente escribe un código más sobrio, accesible y fiable, comprueba el resultado con una auditoría determinista y genera un informe pedagógico.</p>
+          </li>
+          <li>
+            <h4><a href="https://perf-sentinel.dev/" target="_blank" rel="noopener noreferrer">Perf Sentinel<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>Perf Sentinel es una herramienta open source ligera y políglota. Detecta en las trazas de ejecución los antipatrones de rendimiento (consultas N+1, llamadas redundantes, entradas y salidas lentas) y cuantifica su impacto de carbono. Un plugin de Claude Code la integra en las pruebas de integración, antes de producción.</p>
+          </li>
+          <li>
+            <h4><a href="https://institut-du-numerique-responsable.github.io/es/" target="_blank" rel="noopener noreferrer">Open source en GitHub<span class="sr"> (se abre en una pestaña nueva)</span></a></h4>
+            <p>Una página presenta nuestros 25 repositorios open source en seis idiomas: skills para asistentes de IA de código, medición de impacto, auditoría, arquitectura y compras responsables. El código fuente de este sitio forma parte de ellos.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq" class="band">
+      <div class="wrap faq">
+        <div class="faq-title">
+          <h2>Preguntas frecuentes</h2>
+          <p>Respuestas breves sobre la red, el enfoque y cómo unirse.</p>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>¿Qué es ISIT Europe?</summary>
+            <p>ISIT Europe es la red europea de Institutos de Digital Responsable (Sustainable IT). Reúne tres asociaciones independientes sin ánimo de lucro: INR Francia (creado en 2018), ISIT Belgium (2020) e ISIT Switzerland (2021). Más de 290 organizaciones son miembros: grandes empresas, pymes, administraciones locales, escuelas, universidades y ONG.</p>
+          </details>
+          <details>
+            <summary>¿Qué es el digital responsable?</summary>
+            <p>El digital responsable es un enfoque que reduce la huella ambiental y social de la tecnología digital. Se apoya en tres pilares, las 3P: People (servicios inclusivos, accesibles y éticos), Planet (una huella ambiental menor) y Prosperity (un reparto justo del valor creado).</p>
+          </details>
+          <details>
+            <summary>¿Cómo mide una organización su huella digital?</summary>
+            <p>WeNR es una evaluación anual gratuita. Mide la huella del sistema de información de una organización y su madurez en digital responsable según los ejes People, Planet y Prosperity. Para una persona en su trabajo, la calculadora Myimpact estima la huella digital profesional.</p>
+          </details>
+          <details>
+            <summary>¿Qué recursos gratuitos publica la red?</summary>
+            <p>La red publica el MOOC de Digital Responsable (4 h 30 de vídeos, textos y contenidos interactivos), el referencial GR491 (61 recomendaciones y 516 criterios en 8 familias), la Carta de Digital Responsable y 25 repositorios open source, entre ellos skills de ecodiseño para asistentes de IA de código.</p>
+          </details>
+          <details>
+            <summary>¿Cómo se une una organización a la red?</summary>
+            <p>Una organización se adhiere al instituto de su país: el INR en Francia, ISIT Belgium en Bélgica o ISIT Switzerland en Suiza. Cada instituto es una asociación independiente con sus propios socios. Firmar la Carta de Digital Responsable es un primer compromiso público.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <div class="footer-content">
-      <p>&copy; 2026 ISIT Europe · <a href="/es/legal-notices.html">Avisos legales &amp; política de privacidad</a> · <a href="/es/cookies.html">Cookies</a> · <a href="/es/declaracion-de-accesibilidad.html">Accesibilidad</a> · <a href="/es/about.html">Sobre el proyecto</a> · <a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></p>
+    <div class="wrap foot">
+      <p>&copy; 2026 ISIT Europe</p>
+      <nav class="foot-links"><a href="/es/legal-notices.html">Avisos legales &amp; política de privacidad</a><a href="/es/cookies.html">Cookies</a><a href="/es/declaracion-de-accesibilidad.html">Accesibilidad</a><a href="/es/about.html">Sobre el proyecto</a><a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></nav>
+      <nav class="share" aria-label="Compartir esta página en redes sociales"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fisit-europe.org%2Fes%2F" target="_blank" rel="noopener noreferrer">Compartir en Facebook<span class="sr"> (se abre en una pestaña nueva)</span></a><a href="https://x.com/intent/tweet?url=https%3A%2F%2Fisit-europe.org%2Fes%2F&amp;text=ISIT%20Europe%20-%20La%20red%20europea%20de%20Institutos%20de%20IT%20Sostenible" target="_blank" rel="noopener noreferrer">Compartir en X<span class="sr"> (se abre en una pestaña nueva)</span></a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fisit-europe.org%2Fes%2F" target="_blank" rel="noopener noreferrer">Compartir en LinkedIn<span class="sr"> (se abre en una pestaña nueva)</span></a></nav>
     </div>
   </footer>
 

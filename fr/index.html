@@ -22,7 +22,7 @@
     <!-- Preload critical assets -->
     <link rel="preload" href="../fonts/open-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/open-sans-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/stylesheet.css">
+    <link rel="stylesheet" href="../css/home.css">
     <link rel="preconnect" href="https://analytic.institutnr.org:8443">
 
     <!-- Open Graph -->
@@ -268,167 +268,198 @@
 <body>
   <a href="#main-content" class="skip-link">Aller au contenu</a>
 
-  <nav class="lang-switcher" aria-label="Langue">
-    <a href="/?lang=en" hreflang="en" lang="en">EN</a>
-    <a href="/fr/" hreflang="fr" lang="fr" aria-current="true">FR</a>
-    <a href="/de/" hreflang="de" lang="de">DE</a>
-    <a href="/it/" hreflang="it" lang="it">IT</a>
-    <a href="/es/" hreflang="es" lang="es">ES</a>
-  </nav>
-
-  <header class="large-content">
-    <h1>Instituts européens du Numérique Responsable</h1>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="/fr/">ISIT Europe</a>
+      <nav class="sections" aria-label="Sections de la page"><a href="#network">Le réseau</a><a href="#projects">Nos projets</a><a href="#faq">Questions fréquentes</a></nav>
+      <nav class="langs" aria-label="Langue"><a href="/?lang=en" hreflang="en" lang="en">EN</a><a href="/fr/" hreflang="fr" lang="fr" aria-current="true">FR</a><a href="/de/" hreflang="de" lang="de">DE</a><a href="/it/" hreflang="it" lang="it">IT</a><a href="/es/" hreflang="es" lang="es">ES</a></nav>
+    </div>
   </header>
 
-  <div id="conteneur">
-    <main id="main-content">
-      <div class="logos">
-        <a class="logo-link" href="https://isit-be.org" target="_blank" rel="noopener noreferrer" title="Accéder au site ISIT Belgium - ouvre dans un nouvel onglet"><picture><source srcset="../logos-resized/isit-be.avif" type="image/avif"><source srcset="../logos-resized/isit-be.webp" type="image/webp"><img class="isit-logo" src="../logos-resized/isit-be.png" alt="ISIT Belgium" width="212" height="60" fetchpriority="high" decoding="async" /></picture></a>
-        <a class="logo-link" href="https://institutnr.org" target="_blank" rel="noopener noreferrer" title="Accéder au site INR France - ouvre dans un nouvel onglet"><picture><source srcset="../logos-resized/inr-fr.avif" type="image/avif"><source srcset="../logos-resized/inr-fr.webp" type="image/webp"><img class="isit-logo" src="../logos-resized/inr-fr.png" alt="INR France" width="195" height="60" fetchpriority="high" decoding="async" /></picture></a>
-        <a class="logo-link" href="https://isit-ch.org/" target="_blank" rel="noopener noreferrer" title="Accéder au site ISIT Switzerland - ouvre dans un nouvel onglet"><picture><source srcset="../logos-resized/isit-ch.avif" type="image/avif"><source srcset="../logos-resized/isit-ch.webp" type="image/webp"><img class="isit-logo" src="../logos-resized/isit-ch.png" alt="ISIT Switzerland" width="214" height="60" fetchpriority="high" decoding="async" /></picture></a>
+  <main id="main-content">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Instituts européens du Numérique Responsable</h1>
+        <p class="lead">Trois associations indépendantes, en Belgique, en France et en Suisse, aident plus de 290 organisations à réduire l'empreinte environnementale et sociale de leur numérique.</p>
       </div>
-      <h2>Objectif du Numérique Responsable</h2>
-      <p>
-        Repenser le numérique vise à construire un monde numérique soutenable pour la planète, bénéfique au plus grand nombre, dans un partage équitable de la valeur créée. Ce principe repose sur les 3P, les trois piliers du Numérique Responsable : People, Planet, Prosperity (Personnes, Planète, Prospérité).
-      </p>
-      <h2>Qui sommes-nous</h2>
-      <p>
-        L'ambition d'ISIT Europe est de rassembler entreprises, organisations et individus, et de les accompagner dans la réussite de leur transition numérique tout en réduisant l'empreinte environnementale et sociale de leurs services et usages numériques. Grâce au soutien de nos membres et des pouvoirs publics, nous promouvons des technologies et services numériques plus durables, inclusifs et éthiques.
-      </p>
-      <p>
-        Le projet est né en France en 2014 avec un groupe de grandes entreprises souhaitant travailler sur l'empreinte environnementale du numérique (Green IT). En 2018, l'association Institut du Numérique Responsable a été créée en France. Le réseau réunit aujourd'hui trois associations à but non lucratif en Belgique, France et Suisse. Plus de 290 organisations (grandes entreprises, PME, collectivités, écoles, universités, ONG) sont membres de ce réseau.
-      </p>
-    </main>
-    <aside id="side-content">
-      <div class="square-content">
-        <h3>ISIT Belgium</h3>
-        <p>
-          L'Institut belge du Numérique Responsable est un think and do tank fondé en 2020, sur le modèle de son équivalent français l'INR. ISIT BE compte plus de 80 membres.
-        </p>
-        <a href="https://isit-be.org" target="_blank" rel="noopener noreferrer" title="Accéder au site ISIT Belgium - ouvre dans un nouvel onglet">&rsaquo; En savoir plus</a>
-      </div>
-      <div class="square-content">
-        <h3>INR France</h3>
-        <p>
-          Créé en 2018, l'INR France compte plus de 170 membres et est notamment accompagné par la Région Nouvelle-Aquitaine, l'ADEME, le Ministère de la Transition écologique et la Direction interministérielle du numérique.
-        </p>
-        <a href="https://institutnr.org" target="_blank" rel="noopener noreferrer" title="Accéder au site INR France - ouvre dans un nouvel onglet">&rsaquo; En savoir plus</a>
-      </div>
-      <div class="square-content">
-        <h3>ISIT Switzerland</h3>
-        <p>
-          L'Institut suisse du Numérique Responsable est une association à but non lucratif fondée en 2021 en partenariat avec l'INR français et l'ISIT belge. ISIT Switzerland est présent en Suisse romande et prévoit d'étendre son action à l'ensemble du pays. L'association compte 40 membres.
-        </p>
-        <a href="https://isit-ch.org/" target="_blank" rel="noopener noreferrer" title="Accéder au site ISIT Switzerland - ouvre dans un nouvel onglet">&rsaquo; En savoir plus</a>
-      </div>
-    </aside>
-  </div>
+    </section>
 
-  <div class="large-content">
-    <h2>Nos projets</h2>
-    <div id="projects">
-      <div class="one-project">
-        <h3>WeNR</h3>
-        <p>Cet outil permet à toute organisation de mesurer l'empreinte de son système d'information, d'analyser où se situent les impacts et de mesurer son niveau de maturité Numérique Responsable, selon le triptyque People-Planet-Prosperity.</p>
-        <a href="https://wenr.isit-europe.org/" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
+    <section id="network" class="band">
+      <div class="wrap">
+        <h2>Le réseau</h2>
+        <ul class="institutes">
+          <li>
+            <div class="logo"><picture><source srcset="../logos-resized/isit-be.avif" type="image/avif"><source srcset="../logos-resized/isit-be.webp" type="image/webp"><img src="../logos-resized/isit-be.png" alt="" width="212" height="60" fetchpriority="high" decoding="async" /></picture></div>
+            <h3>ISIT Belgium</h3>
+            <p>L'Institut belge du Numérique Responsable est un think and do tank fondé en 2020, sur le modèle de son équivalent français l'INR. ISIT BE compte plus de 80 membres.</p>
+            <a href="https://isit-be.org" target="_blank" rel="noopener noreferrer">Site de ISIT Belgium<span class="sr"> (nouvel onglet)</span></a>
+          </li>
+          <li>
+            <div class="logo"><picture><source srcset="../logos-resized/inr-fr.avif" type="image/avif"><source srcset="../logos-resized/inr-fr.webp" type="image/webp"><img src="../logos-resized/inr-fr.png" alt="" width="195" height="60" fetchpriority="high" decoding="async" /></picture></div>
+            <h3>INR France</h3>
+            <p>Créé en 2018, l'INR France compte plus de 170 membres et est notamment accompagné par la Région Nouvelle-Aquitaine, l'ADEME, le Ministère de la Transition écologique et la Direction interministérielle du numérique.</p>
+            <a href="https://institutnr.org" target="_blank" rel="noopener noreferrer">Site de INR France<span class="sr"> (nouvel onglet)</span></a>
+          </li>
+          <li>
+            <div class="logo"><picture><source srcset="../logos-resized/isit-ch.avif" type="image/avif"><source srcset="../logos-resized/isit-ch.webp" type="image/webp"><img src="../logos-resized/isit-ch.png" alt="" width="214" height="60" fetchpriority="high" decoding="async" /></picture></div>
+            <h3>ISIT Switzerland</h3>
+            <p>L'Institut suisse du Numérique Responsable est une association à but non lucratif fondée en 2021 en partenariat avec l'INR français et l'ISIT belge. ISIT Switzerland est présent en Suisse romande et prévoit d'étendre son action à l'ensemble du pays. L'association compte 40 membres.</p>
+            <a href="https://isit-ch.org/" target="_blank" rel="noopener noreferrer">Site de ISIT Switzerland<span class="sr"> (nouvel onglet)</span></a>
+          </li>
+        </ul>
       </div>
-      <div class="one-project">
-        <h3>MOOC Numérique Responsable</h3>
-        <p>Le MOOC Numérique Responsable propose 4h30 de vidéos, de textes et de contenus interactifs. Il offre les connaissances théoriques pour maîtriser les fondamentaux de la démarche Numérique Responsable.</p>
-        <a href="https://www.academie-nr.org" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-      <div class="one-project">
-        <h3>Certificat Numérique Responsable</h3>
-        <p>À l'issue du MOOC, vous pouvez passer un examen sous forme de QCM en ligne pour obtenir le Certificat de connaissances Numérique Responsable, attestant de la maîtrise des fondamentaux de la démarche.</p>
-        <a href="https://institutnr.org/sustainable-it-certificate-of-knowledge" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-      <div class="one-project">
-        <h3>Charte Numérique Responsable</h3>
-        <p>La charte synthétise les engagements pris par le signataire pour s'orienter vers une démarche Numérique Responsable. Bien que non soumise à audit, elle engage publiquement chaque signataire à tout mettre en œuvre pour entrer dans une démarche Numérique Responsable.</p>
-        <a href="https://charter.isit-europe.org" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-      <div class="one-project">
-        <h3>Label Numérique Responsable</h3>
-        <p>Le Label Numérique Responsable, créé par l'INR France, valide la démarche globale Numérique Responsable de l'organisation et la motivation des équipes IT. Le Label démontre le professionnalisme de votre mise en œuvre Numérique Responsable, c'est pourquoi le processus de labellisation est exigeant.</p>
-        <a href="https://isit-be.org/the-sustainable-it-label" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-      <div class="one-project last-line">
-        <h3>Myimpact</h3>
-        <p>Pour éclairer les impacts liés à notre surconsommation du numérique, l'ISIT a créé un calculateur qui permet de calculer simplement son impact numérique professionnel. La version 1.1 du calculateur a été déployée en juillet 2022 avec des indicateurs actualisés et de nouvelles sections pour affiner le calcul.</p>
-        <a href="https://myimpact.isit-europe.org" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-      <div class="one-project">
-        <h3>Référentiel de conception de services numériques responsables</h3>
-        <p>L'ambition est de permettre au plus grand nombre d'organisations d'acquérir les bonnes méthodes pour développer des services numériques responsables, en répondant aux enjeux People, Planet, Prosperity. Ce référentiel, le GR491, réunit 61 recommandations et 516 critères en 8 familles qui suivent un projet de conception de service numérique.</p>
-        <a href="https://gr491.isit-europe.org/en" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-      <div class="one-project">
-        <h3>Annuaire des experts du numérique</h3>
-        <p>Le réseau ISIT en Europe lance l'annuaire des experts du Numérique Responsable. Cet outil vise à faciliter la recherche de profils qualifiés pour accompagner la structuration et le développement de la démarche Numérique Responsable des organisations.</p>
-        <a href="https://experts.isit-europe.org" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-      <div class="one-project">
-        <h3>Green Claude</h3>
-        <p>Skill d'écoconception pour Claude Code : l'assistant applique les règles du numérique responsable pendant qu'il écrit le code, au moment où les choix ne coûtent encore rien. 131 règles générales, 137 règles pour 24 langages et frameworks, 30 règles de sobriété en tokens et un outil d'audit local. Sources : RGESN, GR491, Green Software Foundation et W3C.</p>
-        <a href="https://institut-du-numerique-responsable.github.io/green-claude/" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-      <div class="one-project">
-        <h3>Green Codex</h3>
-        <p>Skill pour Codex qui applique le numérique responsable pendant la conception, le développement, la revue et l'audit de logiciels et de services numériques. Il traduit le RGESN, le GR491, Opquast et le RGAA en méthode de travail, et ajoute des règles de sobriété en tokens pour les agents de développement.</p>
-        <a href="https://institut-du-numerique-responsable.github.io/green-codex/" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-      <div class="one-project">
-        <h3>Green Vibe</h3>
-        <p>Plugin numérique responsable pour Mistral Vibe : 312 règles couvrant le Green IT, l'IT for Green, l'IT for Social et le Social for IT, plus la sobriété en tokens. L'agent écrit un code plus sobre, plus accessible et plus fiable, vérifie le résultat par un audit déterministe et produit un rapport pédagogique.</p>
-        <a href="https://github.com/Institut-du-Numerique-Responsable/green-vibe" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-      <div class="one-project">
-        <h3>Open source sur GitHub</h3>
-        <p>Une page présente nos 25 dépôts open source en six langues : skills pour assistants IA de code, mesure d'impact, audit, architecture et achats responsables. Le code source de ce site en fait partie.</p>
-        <a href="https://institut-du-numerique-responsable.github.io/" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-      <div class="one-project">
-        <h3>Perf Sentinel</h3>
-        <p>Perf Sentinel est un outil open source, léger et polyglotte. Il détecte dans les traces d'exécution les anti-patterns de performance (requêtes N+1, appels redondants, entrées-sorties lentes) et chiffre leur impact carbone. Un plugin Claude Code l'intègre aux tests d'intégration, avant la mise en production.</p>
-        <a href="https://perf-sentinel.dev/" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-      <div class="one-project">
-        <h3>Clausier Numérique Responsable</h3>
-        <p>Conçu par l'INR et la FTCC, le Clausier Numérique Responsable rassemble 102 clauses types pour intégrer le numérique responsable dans les achats IT : RFI/RFP, CCAP/CCTP et contrats. Il est publié en Markdown, en classeur Excel et en site web, sous licence CC BY 4.0.</p>
-        <a href="https://institutnr.org/clausier-numerique-ecoresponsable" target="_blank" rel="noopener noreferrer" title="Explorer - ouvre dans un nouvel onglet">Explorer le projet</a>
-      </div>
-    </div>
-  </div>
+    </section>
 
-  <div class="social-sharing" role="region" aria-label="Partagez cette page sur les réseaux sociaux">
-    <a href="https://www.facebook.com/sharer/sharer.php?u=https://isit-europe.org/fr/" target="_blank" rel="noopener noreferrer" aria-label="Partager sur Facebook">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 9H15V6.5h-1.5C11.6 6.5 10 8.1 10 10.1V12H8v3h2v6h3v-6h2.2l.8-3H13v-1.6c0-.6.4-1.4 1.5-1.4z"/></svg>
-    </a>
-    <a href="https://twitter.com/intent/tweet?url=https://isit-europe.org/fr/&text=ISIT%20Europe%20-%20Réseau%20européen%20des%20Instituts%20du%20Numérique%20Responsable" target="_blank" rel="noopener noreferrer" aria-label="Partager sur X (Twitter)">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>
-    </a>
-    <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://isit-europe.org/fr/&title=ISIT%20Europe" target="_blank" rel="noopener noreferrer" aria-label="Partager sur LinkedIn">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.94 8.5H4.56V19h2.38V8.5zM5.75 4.5a1.38 1.38 0 100 2.75 1.38 1.38 0 000-2.75zM19.44 19h-2.38v-5.4c0-1.29-.46-2.17-1.6-2.17-.87 0-1.39.59-1.62 1.15-.08.2-.1.48-.1.76V19h-2.38s.03-9.53 0-10.5h2.38v1.49c.32-.49.88-1.19 2.14-1.19 1.56 0 2.73 1.02 2.73 3.2V19z"/></svg>
-    </a>
-  </div>
+    <section class="wrap two">
+      <div>
+        <h2>Objectif du Numérique Responsable</h2>
+        <p>Repenser le numérique vise à construire un monde numérique soutenable pour la planète, bénéfique au plus grand nombre, dans un partage équitable de la valeur créée. Ce principe repose sur les 3P, les trois piliers du Numérique Responsable : People, Planet, Prosperity (Personnes, Planète, Prospérité).</p>
+      </div>
+      <div>
+        <h2>Qui sommes-nous</h2>
+        <p>L'ambition d'ISIT Europe est de rassembler entreprises, organisations et individus, et de les accompagner dans la réussite de leur transition numérique tout en réduisant l'empreinte environnementale et sociale de leurs services et usages numériques. Grâce au soutien de nos membres et des pouvoirs publics, nous promouvons des technologies et services numériques plus durables, inclusifs et éthiques.</p>
+        <p>Le projet est né en France en 2014 avec un groupe de grandes entreprises souhaitant travailler sur l'empreinte environnementale du numérique (Green IT). En 2018, l'association Institut du Numérique Responsable a été créée en France. Le réseau réunit aujourd'hui trois associations à but non lucratif en Belgique, France et Suisse. Plus de 290 organisations (grandes entreprises, PME, collectivités, écoles, universités, ONG) sont membres de ce réseau.</p>
+      </div>
+    </section>
 
-  <div class="large-content" id="faq">
-    <h2>Questions fréquentes</h2>
-    <h3>Qu'est-ce qu'ISIT Europe ?</h3>
-    <p>ISIT Europe est le réseau européen des Instituts du Numérique Responsable. Il réunit trois associations indépendantes à but non lucratif : l'INR en France (créé en 2018), ISIT Belgium (2020) et ISIT Switzerland (2021). Plus de 290 organisations en sont membres : grandes entreprises, PME, collectivités, écoles, universités et ONG.</p>
-    <h3>Qu'est-ce que le numérique responsable ?</h3>
-    <p>Le numérique responsable est une démarche qui réduit l'empreinte environnementale et sociale du numérique. Elle repose sur trois piliers, les 3P : People (des services inclusifs, accessibles et éthiques), Planet (une empreinte environnementale réduite) et Prosperity (un partage équitable de la valeur créée).</p>
-    <h3>Comment mesurer l'empreinte numérique d'une organisation ?</h3>
-    <p>WeNR est une évaluation annuelle gratuite. Elle mesure l'empreinte du système d'information d'une organisation et sa maturité Numérique Responsable selon les axes People, Planet et Prosperity. Pour une personne au travail, le calculateur Myimpact estime une empreinte numérique professionnelle.</p>
-    <h3>Quelles ressources gratuites le réseau publie-t-il ?</h3>
-    <p>Le réseau publie le MOOC Numérique Responsable (4h30 de vidéos, de textes et de contenus interactifs), le référentiel GR491 (61 recommandations et 516 critères en 8 familles), la Charte Numérique Responsable et 25 dépôts open source, dont des skills d'écoconception pour assistants IA de code.</p>
-    <h3>Comment une organisation rejoint-elle le réseau ?</h3>
-    <p>Une organisation adhère à l'institut de son pays : l'INR en France, ISIT Belgium en Belgique ou ISIT Switzerland en Suisse. Chaque institut est une association indépendante avec ses propres adhérents. Signer la Charte Numérique Responsable constitue un premier engagement public.</p>
-  </div>
+    <section id="projects" class="wrap">
+      <h2>Nos projets</h2>
+      <p class="intro">Quatorze projets, classés par besoin.</p>
+      <div class="group">
+        <div class="group-title">
+          <h3>Mesurer</h3>
+          <p>Savoir où se situent les impacts avant d'agir.</p>
+        </div>
+        <ul class="project-list">
+          <li>
+            <h4><a href="https://wenr.isit-europe.org/" target="_blank" rel="noopener noreferrer">WeNR<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>Cet outil permet à toute organisation de mesurer l'empreinte de son système d'information, d'analyser où se situent les impacts et de mesurer son niveau de maturité Numérique Responsable, selon le triptyque People-Planet-Prosperity.</p>
+          </li>
+          <li>
+            <h4><a href="https://myimpact.isit-europe.org" target="_blank" rel="noopener noreferrer">Myimpact<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>Pour éclairer les impacts liés à notre surconsommation du numérique, l'ISIT a créé un calculateur qui permet de calculer simplement son impact numérique professionnel. La version 1.1 du calculateur a été déployée en juillet 2022 avec des indicateurs actualisés et de nouvelles sections pour affiner le calcul.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="group">
+        <div class="group-title">
+          <h3>Se former</h3>
+          <p>Acquérir les fondamentaux et les faire reconnaître.</p>
+        </div>
+        <ul class="project-list">
+          <li>
+            <h4><a href="https://www.academie-nr.org" target="_blank" rel="noopener noreferrer">MOOC Numérique Responsable<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>Le MOOC Numérique Responsable propose 4h30 de vidéos, de textes et de contenus interactifs. Il offre les connaissances théoriques pour maîtriser les fondamentaux de la démarche Numérique Responsable.</p>
+          </li>
+          <li>
+            <h4><a href="https://institutnr.org/sustainable-it-certificate-of-knowledge" target="_blank" rel="noopener noreferrer">Certificat Numérique Responsable<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>À l'issue du MOOC, vous pouvez passer un examen sous forme de QCM en ligne pour obtenir le Certificat de connaissances Numérique Responsable, attestant de la maîtrise des fondamentaux de la démarche.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="group">
+        <div class="group-title">
+          <h3>S'engager</h3>
+          <p>Rendre la démarche publique, puis la faire valider.</p>
+        </div>
+        <ul class="project-list">
+          <li>
+            <h4><a href="https://charter.isit-europe.org" target="_blank" rel="noopener noreferrer">Charte Numérique Responsable<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>La charte synthétise les engagements pris par le signataire pour s'orienter vers une démarche Numérique Responsable. Bien que non soumise à audit, elle engage publiquement chaque signataire à tout mettre en œuvre pour entrer dans une démarche Numérique Responsable.</p>
+          </li>
+          <li>
+            <h4><a href="https://isit-be.org/the-sustainable-it-label" target="_blank" rel="noopener noreferrer">Label Numérique Responsable<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>Le Label Numérique Responsable, créé par l'INR France, valide la démarche globale Numérique Responsable de l'organisation et la motivation des équipes IT. Le Label démontre le professionnalisme de votre mise en œuvre Numérique Responsable, c'est pourquoi le processus de labellisation est exigeant.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="group">
+        <div class="group-title">
+          <h3>Concevoir et acheter</h3>
+          <p>Appliquer la démarche aux projets et aux marchés.</p>
+        </div>
+        <ul class="project-list">
+          <li>
+            <h4><a href="https://gr491.isit-europe.org/en" target="_blank" rel="noopener noreferrer">Référentiel de conception de services numériques responsables<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>L'ambition est de permettre au plus grand nombre d'organisations d'acquérir les bonnes méthodes pour développer des services numériques responsables, en répondant aux enjeux People, Planet, Prosperity. Ce référentiel, le GR491, réunit 61 recommandations et 516 critères en 8 familles qui suivent un projet de conception de service numérique.</p>
+          </li>
+          <li>
+            <h4><a href="https://institutnr.org/clausier-numerique-ecoresponsable" target="_blank" rel="noopener noreferrer">Clausier Numérique Responsable<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>Conçu par l'INR et la FTCC, le Clausier Numérique Responsable rassemble 102 clauses types pour intégrer le numérique responsable dans les achats IT : RFI/RFP, CCAP/CCTP et contrats. Il est publié en Markdown, en classeur Excel et en site web, sous licence CC BY 4.0.</p>
+          </li>
+          <li>
+            <h4><a href="https://experts.isit-europe.org" target="_blank" rel="noopener noreferrer">Annuaire des experts du numérique<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>Le réseau ISIT en Europe lance l'annuaire des experts du Numérique Responsable. Cet outil vise à faciliter la recherche de profils qualifiés pour accompagner la structuration et le développement de la démarche Numérique Responsable des organisations.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="group">
+        <div class="group-title">
+          <h3>Développer</h3>
+          <p>Écrire du code sobre avec un assistant IA.</p>
+        </div>
+        <ul class="project-list">
+          <li>
+            <h4><a href="https://institut-du-numerique-responsable.github.io/green-claude/" target="_blank" rel="noopener noreferrer">Green Claude<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>Skill d'écoconception pour Claude Code : l'assistant applique les règles du numérique responsable pendant qu'il écrit le code, au moment où les choix ne coûtent encore rien. 131 règles générales, 137 règles pour 24 langages et frameworks, 30 règles de sobriété en tokens et un outil d'audit local. Sources : RGESN, GR491, Green Software Foundation et W3C.</p>
+          </li>
+          <li>
+            <h4><a href="https://institut-du-numerique-responsable.github.io/green-codex/" target="_blank" rel="noopener noreferrer">Green Codex<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>Skill pour Codex qui applique le numérique responsable pendant la conception, le développement, la revue et l'audit de logiciels et de services numériques. Il traduit le RGESN, le GR491, Opquast et le RGAA en méthode de travail, et ajoute des règles de sobriété en tokens pour les agents de développement.</p>
+          </li>
+          <li>
+            <h4><a href="https://github.com/Institut-du-Numerique-Responsable/green-vibe" target="_blank" rel="noopener noreferrer">Green Vibe<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>Plugin numérique responsable pour Mistral Vibe : 312 règles couvrant le Green IT, l'IT for Green, l'IT for Social et le Social for IT, plus la sobriété en tokens. L'agent écrit un code plus sobre, plus accessible et plus fiable, vérifie le résultat par un audit déterministe et produit un rapport pédagogique.</p>
+          </li>
+          <li>
+            <h4><a href="https://perf-sentinel.dev/" target="_blank" rel="noopener noreferrer">Perf Sentinel<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>Perf Sentinel est un outil open source, léger et polyglotte. Il détecte dans les traces d'exécution les anti-patterns de performance (requêtes N+1, appels redondants, entrées-sorties lentes) et chiffre leur impact carbone. Un plugin Claude Code l'intègre aux tests d'intégration, avant la mise en production.</p>
+          </li>
+          <li>
+            <h4><a href="https://institut-du-numerique-responsable.github.io/" target="_blank" rel="noopener noreferrer">Open source sur GitHub<span class="sr"> (nouvel onglet)</span></a></h4>
+            <p>Une page présente nos 25 dépôts open source en six langues : skills pour assistants IA de code, mesure d'impact, audit, architecture et achats responsables. Le code source de ce site en fait partie.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq" class="band">
+      <div class="wrap faq">
+        <div class="faq-title">
+          <h2>Questions fréquentes</h2>
+          <p>Les réponses courtes sur le réseau, la démarche et les moyens de la rejoindre.</p>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Qu'est-ce qu'ISIT Europe ?</summary>
+            <p>ISIT Europe est le réseau européen des Instituts du Numérique Responsable. Il réunit trois associations indépendantes à but non lucratif : l'INR en France (créé en 2018), ISIT Belgium (2020) et ISIT Switzerland (2021). Plus de 290 organisations en sont membres : grandes entreprises, PME, collectivités, écoles, universités et ONG.</p>
+          </details>
+          <details>
+            <summary>Qu'est-ce que le numérique responsable ?</summary>
+            <p>Le numérique responsable est une démarche qui réduit l'empreinte environnementale et sociale du numérique. Elle repose sur trois piliers, les 3P : People (des services inclusifs, accessibles et éthiques), Planet (une empreinte environnementale réduite) et Prosperity (un partage équitable de la valeur créée).</p>
+          </details>
+          <details>
+            <summary>Comment mesurer l'empreinte numérique d'une organisation ?</summary>
+            <p>WeNR est une évaluation annuelle gratuite. Elle mesure l'empreinte du système d'information d'une organisation et sa maturité Numérique Responsable selon les axes People, Planet et Prosperity. Pour une personne au travail, le calculateur Myimpact estime une empreinte numérique professionnelle.</p>
+          </details>
+          <details>
+            <summary>Quelles ressources gratuites le réseau publie-t-il ?</summary>
+            <p>Le réseau publie le MOOC Numérique Responsable (4h30 de vidéos, de textes et de contenus interactifs), le référentiel GR491 (61 recommandations et 516 critères en 8 familles), la Charte Numérique Responsable et 25 dépôts open source, dont des skills d'écoconception pour assistants IA de code.</p>
+          </details>
+          <details>
+            <summary>Comment une organisation rejoint-elle le réseau ?</summary>
+            <p>Une organisation adhère à l'institut de son pays : l'INR en France, ISIT Belgium en Belgique ou ISIT Switzerland en Suisse. Chaque institut est une association indépendante avec ses propres adhérents. Signer la Charte Numérique Responsable constitue un premier engagement public.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <div class="footer-content">
-      <p>&copy; 2026 ISIT Europe · <a href="/fr/legal-notices.html">Mentions légales &amp; politique de confidentialité</a> · <a href="/fr/cookies.html">Cookies</a> · <a href="/fr/declaration-accessibilite.html">Accessibilité</a> · <a href="/fr/about.html">À propos</a> · <a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></p>
+    <div class="wrap foot">
+      <p>&copy; 2026 ISIT Europe</p>
+      <nav class="foot-links"><a href="/fr/legal-notices.html">Mentions légales &amp; politique de confidentialité</a><a href="/fr/cookies.html">Cookies</a><a href="/fr/declaration-accessibilite.html">Accessibilité</a><a href="/fr/about.html">À propos</a><a href="/pages/monitoring.html" rel="nofollow">Monitoring</a></nav>
+      <nav class="share" aria-label="Partagez cette page sur les réseaux sociaux"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fisit-europe.org%2Ffr%2F" target="_blank" rel="noopener noreferrer">Partager sur Facebook<span class="sr"> (nouvel onglet)</span></a><a href="https://x.com/intent/tweet?url=https%3A%2F%2Fisit-europe.org%2Ffr%2F&amp;text=ISIT%20Europe%20-%20R%C3%A9seau%20europ%C3%A9en%20des%20Instituts%20du%20Num%C3%A9rique%20Responsable" target="_blank" rel="noopener noreferrer">Partager sur X<span class="sr"> (nouvel onglet)</span></a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fisit-europe.org%2Ffr%2F" target="_blank" rel="noopener noreferrer">Partager sur LinkedIn<span class="sr"> (nouvel onglet)</span></a></nav>
     </div>
   </footer>
 
