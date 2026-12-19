@@ -20,16 +20,24 @@
 
 - [WeNR](https://wenr.isit-europe.org/): free annual assessment of an organisation's information-system footprint and Sustainable IT maturity. Own [llms.txt](https://wenr.isit-europe.org/llms.txt).
 - [Sustainable IT Toolbox](https://sustainableit-tools.isit-europe.org/): curated, link-checked catalogue of 340+ tools, guides and reference documents. Own [llms.txt](https://sustainableit-tools.isit-europe.org/llms.txt).
-- [GR491](https://gr491.isit-europe.org/): 491 recommendations across 8 families for responsible digital service design. Own [llms.txt](https://gr491.isit-europe.org/llms.txt).
+- [GR491](https://gr491.isit-europe.org/): 61 recommendations and 516 criteria in 8 families for responsible digital service design. Own [llms.txt](https://gr491.isit-europe.org/llms.txt).
 - [Myimpact](https://myimpact.isit-europe.org/): calculator for an individual's professional digital footprint. Own [llms.txt](https://myimpact.isit-europe.org/llms.txt).
 - [Sustainable IT Charter](https://charter.isit-europe.org/): public commitment framework for organisations starting their Sustainable IT approach. Own [llms.txt](https://charter.isit-europe.org/llms.txt).
 - [Sustainable IT MOOC](https://www.academie-nr.org/): free video, text and interactive course on Sustainable IT fundamentals. Own [llms.txt](https://www.academie-nr.org/llms.txt).
 - [Sustainable IT Certificate](https://institutnr.org/sustainable-it-certificate-of-knowledge): knowledge certification exam following the MOOC.
 - [Sustainable IT Label](https://isit-be.org/the-sustainable-it-label): demanding validation of an organisation's global Sustainable IT approach.
 - [Digital Experts Directory](https://experts.isit-europe.org/): directory of qualified Sustainable IT experts across Europe.
-- [Open source on GitHub](https://github.com/Institut-du-Numerique-Responsable): Sustainable IT skills for AI coding assistants, open to everyone: [`green-claude`](https://institut-du-numerique-responsable.github.io/green-claude/) (Claude Code), [`green-codex`](https://institut-du-numerique-responsable.github.io/green-codex/) (Codex) and [`green-vibe`](https://github.com/Institut-du-Numerique-Responsable/green-vibe) (Mistral Vibe). `skill-nr` (Sustainable IT rules for AI assistants) stays reserved for ISIT and INR members. Other projects include the source of this website.
+- [Open source projects](https://institut-du-numerique-responsable.github.io/en/): 25 open source repositories presented on one page in six languages (FR, EN, DE, NL, ES, IT). Sustainable IT skills for AI coding assistants, open to everyone: [`green-claude`](https://institut-du-numerique-responsable.github.io/green-claude/) (Claude Code), [`green-codex`](https://institut-du-numerique-responsable.github.io/green-codex/) (Codex), [`green-vibe`](https://github.com/Institut-du-Numerique-Responsable/green-vibe) (Mistral Vibe) and [`green-skill`](https://institut-du-numerique-responsable.github.io/green-skill/) for 11 other assistants. Source code on [GitHub](https://github.com/Institut-du-Numerique-Responsable), including this website.
 - [Perf Sentinel](https://perf-sentinel.dev/): lightweight, polyglot open-source tool that detects performance anti-patterns (N+1 queries, redundant calls, slow I/O) in execution traces and scores their carbon impact.
 - [Sustainable IT Clause Library](https://institutnr.org/clausier-numerique-ecoresponsable): 102 model clauses by INR and the FTCC for bringing Sustainable IT into IT procurement (RFI/RFP, tender specifications, contracts). CC BY 4.0, in French.
+
+## Frequently asked questions
+
+- **What is ISIT Europe?** ISIT Europe is the European network of Institutes for Sustainable IT. It brings together three independent non-profit associations: INR France (founded in 2018), ISIT Belgium (2020) and ISIT Switzerland (2021). More than 290 organisations are members: large companies, SMEs, local authorities, schools, universities and NGOs.
+- **What is Sustainable IT?** Sustainable IT is an approach that reduces the environmental and social footprint of digital technology. It rests on three pillars, the 3Ps: People (inclusive, accessible and ethical services), Planet (a smaller environmental footprint) and Prosperity (a fair sharing of the value created).
+- **How can an organisation measure its digital footprint?** WeNR is a free annual assessment. It measures the footprint of an organisation's information system and its Sustainable IT maturity across People, Planet and Prosperity. For one person at work, the Myimpact calculator estimates a professional digital footprint.
+- **Which free resources does the network publish?** The network publishes the Sustainable IT MOOC (4h30 of video, text and interactive content), the GR491 handbook (61 recommendations and 516 criteria in 8 families), the Sustainable IT Charter and 25 open source repositories, including eco-design skills for AI coding assistants.
+- **How can an organisation join the network?** An organisation joins the institute of its country: INR in France, ISIT Belgium in Belgium or ISIT Switzerland in Switzerland. Each institute is an independent association with its own membership. Signing the Sustainable IT Charter is a first public commitment.
 
 ## Pages
 
@@ -50,4 +58,4 @@ Available in English, French, German, Italian and Spanish (language prefixes `/f
 Content reusable with attribution to ISIT Europe (or the relevant member institute / project), linking back to the source page.
 
 ---
-Last updated: 2026-09-07.
+Last updated: 2026-12-19.
