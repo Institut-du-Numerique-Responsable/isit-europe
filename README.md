@@ -125,7 +125,7 @@ isit-europe/
 - Open Graph + Twitter Card with localised `og:locale`
 - Schema.org JSON-LD (`Organization` for homepages, `WebPage` for legal pages)
 - One `<h1>` per page, meta description 120–160 chars, title ≤ 70 chars
-- [`llms.txt`](./llms.txt) at the site root gives AI/LLM crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended…) a compact, structured summary of the network and its pages — none of them are blocked in `robots.txt`, only `pages/monitoring.html` is
+- [`llms.txt`](./llms.txt) at the site root gives AI/LLM crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended…) a compact, structured summary of the network and its pages — none of them are blocked in `robots.txt`
 
 ### GDPR
 - No personal data collected, no form, no cookie, no third-party request
@@ -155,7 +155,7 @@ Target: WCAG 2.1 level AA. Current status is **partial conformance**, based on a
 
 ## Monitoring
 
-[`pages/monitoring.html`](./pages/monitoring.html) is a self-hosted, client-side dashboard that runs same-origin `fetch()` checks (SEO, eco-design, page/asset availability) directly in the browser — no build, no backend. It is deliberately `noindex, nofollow` and disallowed in `robots.txt`, since it is an operational tool, not public content.
+[`pages/monitoring.html`](./pages/monitoring.html) is a self-hosted, client-side dashboard that runs same-origin `fetch()` checks (SEO, eco-design, page/asset availability) directly in the browser — no build, no backend. It is deliberately `noindex, nofollow` (meta tag and `X-Robots-Tag` header), since it is an operational tool, not public content. It must stay crawlable in `robots.txt`: a blocked page keeps its noindex unread, and Google then indexes the URL from the footer links.
 
 It **must be served over HTTP(S)** (deployed site, or a local static server such as `python3 -m http.server`) — opening the file directly (`file://`) breaks every check, since `fetch()` cannot resolve same-origin relative paths without a real origin.
 

@@ -72,6 +72,14 @@ RewriteRule ^$ /it/ [R=302,L]
     Header unset Server
 </IfModule>
 
+# Tableau de suivi interne : hors index. Le noindex passe aussi par l'en-tête,
+# robots.txt ne doit pas bloquer cette page (sinon Google ne lit pas le noindex).
+<IfModule mod_headers.c>
+    <FilesMatch "^monitoring\.html$">
+        Header always set X-Robots-Tag "noindex, nofollow"
+    </FilesMatch>
+</IfModule>
+
 # Compression
 <IfModule mod_deflate.c>
     AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/json application/javascript image/svg+xml application/xhtml+xml
