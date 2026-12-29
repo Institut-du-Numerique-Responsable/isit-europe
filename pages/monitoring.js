@@ -20,7 +20,12 @@ const PAGES = [
   ['fr', '/fr/cookies.html'],
   ['de', '/de/cookies.html'],
   ['it', '/it/cookies.html'],
-  ['es', '/es/cookies.html']
+  ['es', '/es/cookies.html'],
+  ['en', '/ecodesign.html'],
+  ['fr', '/fr/ecoconception.html'],
+  ['de', '/de/oekodesign.html'],
+  ['it', '/it/ecoprogettazione.html'],
+  ['es', '/es/ecodiseno.html']
 ];
 
 const ASSETS = [

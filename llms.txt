@@ -45,6 +45,7 @@
 - [About](https://isit-europe.org/about.html): origin, mission, full project list, and the self-hosted website behind the network.
 - [Legal notices](https://isit-europe.org/legal-notices.html): publisher information and privacy policy.
 - [Accessibility declaration](https://isit-europe.org/accessibility-declaration.html): WCAG 2.1 AA conformance status and accessibility contact.
+- [Eco-design](https://isit-europe.org/ecodesign.html): eco-design level of this website, measured with [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli).
 
 Available in English, French, German, Italian and Spanish (language prefixes `/fr/`, `/de/`, `/it/`, `/es/`).
 
@@ -58,4 +59,4 @@ Available in English, French, German, Italian and Spanish (language prefixes `/f
 Content reusable with attribution to ISIT Europe (or the relevant member institute / project), linking back to the source page.
 
 ---
-Last updated: 2026-12-19.
+Last updated: 2026-12-29.
