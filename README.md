@@ -38,7 +38,7 @@ Requests to `/` are redirected (`302`) to the matching language subdirectory bas
 - Root: English pages. `fr/`, `de/`, `it/`, `es/`: the same six pages in each language (home, about, legal notices, cookies, accessibility statement, eco-design). Some file names are translated.
 - `css/site.css`: the only stylesheet. `js/matomo.js`: cookieless analytics loader.
 - `fonts/`: Open Sans, one variable font file per character set (weights 400 to 800).
-- `logos-resized/`: homepage partner logos (AVIF, WebP, PNG). `medias/`: favicon and social sharing image.
+- `logos-resized/`: homepage partner logos (AVIF, WebP, PNG). `medias/`: favicon, social sharing image and the logo declared in the structured data.
 - `.htaccess`: HTTPS, language redirect, security headers, cache, compression.
 - `sitemap.xml`, `robots.txt`, `llms.txt`: search engines and AI crawlers.
 - `.github/check_site.py`: checks links, anchors, `hreflang`, sitemap and JSON-LD. It runs on every pull request; run it locally with `python3 .github/check_site.py`.

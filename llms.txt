@@ -4,7 +4,7 @@
 
 ## Key facts
 
-- **Founded**: 2014, in France.
+- **Origin**: a working group of large companies started in France in 2014. The first association, INR France, dates from 2018.
 - **Structure**: three independent non-profit associations — INR France (2018), ISIT Belgium (2020), ISIT Switzerland (2021) — working in partnership under the ISIT Europe umbrella.
 - **Members**: 290+ organisations across the three countries combined (large companies, SMEs, local authorities, schools, universities, NGOs).
 - **Framework**: the "3P" principle — People, Planet, Prosperity — the three pillars of Sustainable IT.
