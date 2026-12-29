@@ -17,7 +17,7 @@
     <meta name="color-scheme" content="light dark">
     <link rel="icon" type="image/png" href="medias/favicon.png">
     <link rel="preload" href="fonts/open-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/site.css?v=3">
+    <link rel="stylesheet" href="css/site.css?v=4">
     <link rel="preconnect" href="https://analytic.institutnr.org:8443">
 
     <!-- Open Graph -->
@@ -93,7 +93,7 @@
 
       <section>
         <h2>Conformance status</h2>
-        <p>This website is in a <strong>partial conformance</strong> status: the site largely follows WCAG 2.1 AA, based on an internal self-assessment (manual code review - semantic structure, colour contrast, keyboard navigation, alternative text, focus visibility). A formal third-party audit against the full 106-criteria RGAA reference grid has not been carried out; no percentage compliance score is claimed.</p>
+        <p>This website is in a <strong>partial conformance</strong> status: the site largely follows WCAG 2.1 AA, based on an internal self-assessment. On 29 December 2026 we ran a pre-audit of the 30 public pages against the 106 criteria of RGAA 4.1.2, the French accessibility standard. No third party has audited the site, so we claim no percentage compliance score.</p>
       </section>
 
       <section>
@@ -101,7 +101,7 @@
         <h3>Known limitations</h3>
         <ul>
           <li>Some external partner sites linked from this site (member organisations, project platforms) are outside our control and may not meet the same accessibility level.</li>
-          <li>No formal assistive-technology testing session (screen reader + browser combinations) has been logged yet; testing has been limited to manual code and contrast review.</li>
+          <li>We have not yet tested the site with assistive technology (screen reader and browser combinations). Some defects may have escaped the pre-audit.</li>
         </ul>
         <h3>Content not subject to the accessibility obligation</h3>
         <ul>
@@ -112,6 +112,7 @@
       <section>
         <h2>Establishment of this statement</h2>
         <p>This statement was drawn up on <strong>23 July 2026</strong>. It was updated on <strong>19 December 2026</strong>, after the site was given a new layout: the contrast ratios of the new colour pairs were recalculated (from 4.81:1 to 14.82:1), each project link now carries the project name, and the frequently asked questions use native collapsible blocks that work with the keyboard.</p>
+        <p>We updated it again on <strong>29 December 2026</strong>, after the pre-audit. We fixed the three non-conformities it found: foreign-language passages without a language tag (criterion 8.7), line breaks used as spacing in the legal notices (8.9), and main headings placed outside the main content area (9.2).</p>
         <h3>Technologies used</h3>
         <ul>
           <li>HTML5</li>
@@ -119,13 +120,9 @@
           <li>No client-side JavaScript framework - a small amount of vanilla JS is used only for cookieless analytics.</li>
         </ul>
         <h3>Test environment</h3>
-        <p>Reviewed manually in a current desktop browser (Chromium-based), with automated colour-contrast ratio calculations (WCAG 2.1 formula) for all text/background colour pairs defined in the stylesheet.</p>
+        <p>Chromium on a desktop computer, at widths of 1280, 360 and 320 pixels, in the light and dark themes: axe-core 4.11, the Nu HTML Checker, keyboard navigation on every page and a manual code review.</p>
         <h3>Pages checked</h3>
-        <ol>
-          <li>Home page - <a href="/">isit-europe.org/</a> (and /fr/, /de/, /it/, /es/)</li>
-          <li>Legal notices &amp; privacy policy - <a href="/legal-notices.html">/legal-notices.html</a> · <a href="/cookies.html">Cookies</a> (and localised versions)</li>
-          <li>This accessibility statement</li>
-        </ol>
+        <p>The 30 public pages of the site, in all five languages.</p>
       </section>
 
       <section>
@@ -136,7 +133,7 @@
         </ul>
       </section>
 
-      <p class="legal-update"><em>Last updated: 19 December 2026</em></p>
+      <p class="legal-update"><em>Last updated: 29 December 2026</em></p>
   </div>
   </main>
 

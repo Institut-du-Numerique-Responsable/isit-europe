@@ -71,8 +71,7 @@ isit-europe/
 ├── llms.txt                          # Plain-text summary for AI/LLM crawlers (GPTBot, ClaudeBot, PerplexityBot…)
 ├── .htaccess                         # Apache: HTTPS, security headers, cache, gzip/brotli, language auto-redirect, CSP
 ├── css/
-│   ├── site.css                      # Stylesheet of all public pages (includes self-hosted font declarations)
-│   └── stylesheet.css                # Legacy stylesheet, no longer used by any page
+│   └── site.css                      # Stylesheet of all public pages (includes self-hosted font declarations)
 ├── js/
 │   └── matomo.js                     # Cookieless Matomo analytics loader (external, CSP script-src 'self')
 ├── fonts/                            # Self-hosted Open Sans (GDPR compliant, no Google Fonts)

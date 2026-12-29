@@ -21,7 +21,7 @@
 
     <!-- Preload critical assets -->
     <link rel="preload" href="../fonts/open-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/site.css?v=3">
+    <link rel="stylesheet" href="../css/site.css?v=4">
     <link rel="preconnect" href="https://analytic.institutnr.org:8443">
 
     <!-- Open Graph -->
@@ -98,15 +98,15 @@
 
       <section>
         <h2>État de conformité</h2>
-        <p>Le site isit-europe.org est en <strong>conformité partielle</strong> avec le RGAA version 4. Cette évaluation repose sur une <strong>auto-évaluation interne</strong> (revue manuelle du code : structure sémantique, contraste des couleurs, navigation au clavier, textes alternatifs, visibilité du focus). Aucun audit externe complet selon la grille des 106 critères du RGAA n'a été réalisé à ce jour ; aucun taux de conformité chiffré n'est donc revendiqué.</p>
+        <p>Le site isit-europe.org est en <strong>conformité partielle</strong> avec le RGAA version 4. Cette évaluation repose sur une <strong>auto-évaluation interne</strong> : le 29 décembre 2026, nous avons mené un pré-audit des 30 pages publiques sur la grille des 106 critères du RGAA 4.1.2. Aucun tiers n'a audité le site ; nous ne revendiquons donc aucun taux de conformité chiffré.</p>
       </section>
 
       <section>
         <h2>Contenus non accessibles</h2>
         <h3>Non-conformités connues</h3>
         <ul>
-          <li>Aucun audit RGAA formel (grille des 106 critères) n'a encore été mené par un tiers ou en interne - seule une revue manuelle a été effectuée.</li>
-          <li>Aucune session de test avec technologie d'assistance (lecteur d'écran + navigateur) n'a encore été journalisée.</li>
+          <li>Le pré-audit a relevé trois non-conformités, que nous avons corrigées. Nous n'en connaissons pas d'autre à ce jour.</li>
+          <li>Nous n'avons pas encore testé le site avec une technologie d'assistance (lecteur d'écran et navigateur). Des défauts ont pu échapper au pré-audit.</li>
         </ul>
         <h3>Dérogations pour charge disproportionnée</h3>
         <ul>
@@ -121,6 +121,7 @@
       <section>
         <h2>Établissement de cette déclaration d'accessibilité</h2>
         <p>Cette déclaration a été établie le <strong>23 juillet 2026</strong>. Elle a été mise à jour le <strong>19 décembre 2026</strong>, après la nouvelle mise en page du site : les rapports de contraste des nouvelles paires de couleurs ont été recalculés (de 4,81:1 à 14,82:1), chaque lien de projet porte désormais le nom du projet, et les questions fréquentes utilisent des blocs dépliables natifs, utilisables au clavier.</p>
+        <p>Nous l'avons de nouveau mise à jour le <strong>29 décembre 2026</strong>, après le pré-audit. Les trois non-conformités corrigées : des passages en langue étrangère sans indication de langue (critère 8.7), des sauts de ligne servant d'espacement dans les mentions légales (8.9) et des titres principaux placés hors de la zone de contenu principal (9.2).</p>
 
         <h3>Technologies utilisées pour la réalisation du site</h3>
         <ul>
@@ -130,20 +131,18 @@
         </ul>
 
         <h3>Environnement de test</h3>
-        <p>Vérifications réalisées manuellement dans un navigateur de bureau courant (à base Chromium), avec calcul automatisé des ratios de contraste (formule WCAG 2.1) pour l'ensemble des paires couleur de texte / couleur de fond définies dans la feuille de style.</p>
+        <p>Chromium sur ordinateur de bureau, à 1280, 360 et 320 pixels de large, en thème clair et en thème sombre.</p>
 
         <h3>Outils pour évaluer l'accessibilité</h3>
         <ul>
-          <li>Calcul de contraste WCAG 2.1 (luminance relative)</li>
+          <li>axe-core 4.11, contrastes compris</li>
+          <li>Nu HTML Checker, le validateur HTML du W3C</li>
+          <li>Navigation au clavier sur chaque page</li>
           <li>Revue manuelle du code HTML/CSS (structure des titres, attributs alt, focus, ARIA)</li>
         </ul>
 
         <h3>Pages du site ayant fait l'objet de la vérification</h3>
-        <ol>
-          <li>Page d'accueil - <a href="/fr/">isit-europe.org/fr/</a> (et versions EN, DE, IT, ES)</li>
-          <li>Mentions légales &amp; politique de confidentialité - <a href="/fr/legal-notices.html">/fr/legal-notices.html</a> · <a href="/fr/cookies.html">Cookies</a> (et versions localisées)</li>
-          <li>Cette déclaration d'accessibilité</li>
-        </ol>
+        <p>Les 30 pages publiques du site, dans les cinq langues.</p>
       </section>
 
       <section>
@@ -169,7 +168,7 @@
         </ul>
       </section>
 
-      <p class="legal-update"><em>Dernière mise à jour : 19 décembre 2026</em></p>
+      <p class="legal-update"><em>Dernière mise à jour : 29 décembre 2026</em></p>
   </div>
   </main>
 
