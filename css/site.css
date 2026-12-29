@@ -126,8 +126,8 @@ details p { padding: 0 2rem 1.25rem 0; max-width: 64ch; }
 /* Pied de page */
 footer { border-top: 1px solid var(--line); padding: 2rem 0; font-size: .9rem; }
 .foot { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; align-items: baseline; }
-.foot nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
-.foot nav a { padding: .45rem 0; }
+.foot nav, .share { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.foot nav a, .share a { padding: .45rem 0; }
 .share { margin-left: auto; }
 
 /* Pages intérieures */
