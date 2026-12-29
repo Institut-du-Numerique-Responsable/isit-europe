@@ -41,26 +41,31 @@ isit-europe/
 ├── about.html                        # Project/network presentation (EN)
 ├── legal-notices.html                # Legal notices & privacy policy (EN)
 ├── accessibility-declaration.html    # Accessibility statement (EN, WCAG 2.1 AA)
+├── ecodesign.html                    # Eco-design level (EN), measured with nr-analysis-cli
 ├── fr/                                # French version
 │   ├── index.html
 │   ├── about.html
 │   ├── legal-notices.html
-│   └── declaration-accessibilite.html  # RGAA-structured, French legal recourse
+│   ├── declaration-accessibilite.html  # RGAA-structured, French legal recourse
+│   └── ecoconception.html
 ├── de/                                # German version
 │   ├── index.html
 │   ├── about.html
 │   ├── legal-notices.html
-│   └── barrierefreiheitserklaerung.html
+│   ├── barrierefreiheitserklaerung.html
+│   └── oekodesign.html
 ├── it/                                # Italian version
 │   ├── index.html
 │   ├── about.html
 │   ├── legal-notices.html
-│   └── dichiarazione-di-accessibilita.html
+│   ├── dichiarazione-di-accessibilita.html
+│   └── ecoprogettazione.html
 ├── es/                                # Spanish version
 │   ├── index.html
 │   ├── about.html
 │   ├── legal-notices.html
-│   └── declaracion-de-accesibilidad.html
+│   ├── declaracion-de-accesibilidad.html
+│   └── ecodiseno.html
 ├── pages/
 │   ├── monitoring.html               # Self-hosted uptime/SEO/eco-design dashboard (noindex, client-side only)
 │   └── monitoring.js                 # Dashboard logic (external, CSP script-src 'self')
@@ -159,6 +164,10 @@ Each language ships its own legal-notices page:
 Target: WCAG 2.1 level AA. Current status is **partial conformance**, based on an internal manual review (semantic structure, colour contrast, keyboard navigation, alt text, focus visibility) — not a formal third-party RGAA audit against the full 106-criteria grid, so no compliance percentage is claimed.
 
 - [EN](./accessibility-declaration.html) — [FR](./fr/declaration-accessibilite.html) *(full RGAA structure incl. Défenseur des droits recourse)* — [DE](./de/barrierefreiheitserklaerung.html) — [IT](./it/dichiarazione-di-accessibilita.html) — [ES](./es/declaracion-de-accesibilidad.html)
+
+## Eco-design
+
+[`ecodesign.html`](./ecodesign.html) and its four translations publish the results of an audit run with [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli). After a change to the layout, assets or server configuration, run the audit again and update the figures, the tool version and the date in all five languages.
 
 ## Monitoring
 

@@ -151,6 +151,8 @@ footer { border-top: 1px solid var(--line); padding: 2rem 0; font-size: .9rem; }
 .info-table tbody tr { border-bottom: 1px solid var(--line); }
 
 @media (max-width: 50rem) {
+  /* L'en-tête passe sur deux lignes (97px) : sans cette marge il masque le lien ciblé au clavier. */
+  html { scroll-padding-top: 7rem; }
   .sections { display: none; }
   .hero { padding: 2.5rem 0 2rem; }
   .institutes, .two, .group, .faq, .project-list { grid-template-columns: 1fr; }
