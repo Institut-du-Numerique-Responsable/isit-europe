@@ -33,7 +33,7 @@ RewriteCond %{HTTP_USER_AGENT} (bot|crawler|spider|slurp|lighthouse|pingdom|upti
 RewriteRule ^$ - [L]
 
 # Explicit English request from the lang switcher bypasses Accept-Language
-# detection (fixes: FR/DE/IT browsers clicking "EN" got bounced right back
+# detection (fixes: FR/DE/IT/ES browsers clicking "EN" got bounced right back
 # to their own /xx/ by the rules below, since EN has no dedicated /en/ path).
 RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$)
 RewriteRule ^$ - [L]
@@ -52,6 +52,11 @@ RewriteRule ^$ /de/ [R=302,L]
 RewriteCond %{REQUEST_URI} ^/$
 RewriteCond %{HTTP:Accept-Language} ^it [NC]
 RewriteRule ^$ /it/ [R=302,L]
+
+# Spanish speakers → /es/
+RewriteCond %{REQUEST_URI} ^/$
+RewriteCond %{HTTP:Accept-Language} ^es [NC]
+RewriteRule ^$ /es/ [R=302,L]
 # Anything else (including en-*, unknown) → keep English root
 # ----------------------------------------------------------
 
@@ -64,7 +69,7 @@ RewriteRule ^$ /it/ [R=302,L]
     Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=(), usb=(), interest-cohort=()"
     
     # Enhanced Content Security Policy
-    Header always set Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https://analytic.institutnr.org:8443; script-src 'self' https://analytic.institutnr.org:8443; connect-src 'self' https://analytic.institutnr.org:8443; base-uri 'self'; form-action 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; block-all-mixed-content"
+    Header always set Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https://analytic.institutnr.org:8443; script-src 'self' https://analytic.institutnr.org:8443; connect-src 'self' https://analytic.institutnr.org:8443; base-uri 'self'; form-action 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
     
     # Cross-Origin Headers
     Header always set Cross-Origin-Opener-Policy "same-origin"
@@ -84,28 +89,19 @@ RewriteRule ^$ /it/ [R=302,L]
     AddOutputFilterByType BROTLI_COMPRESS text/html text/css text/plain text/xml application/xml application/json application/javascript image/svg+xml application/xhtml+xml
 </IfModule>
 
-# Cache control
+# Cache control: static assets are set by Cache-Control below, not here
 <IfModule mod_expires.c>
     ExpiresActive On
-    ExpiresDefault                              "access plus 1 month"
     ExpiresByType text/html                     "access plus 0 seconds"
-    ExpiresByType text/css                      "access plus 1 year"
-    ExpiresByType image/png                     "access plus 1 year"
-    ExpiresByType image/jpeg                    "access plus 1 year"
-    ExpiresByType image/svg+xml                 "access plus 1 year"
-    ExpiresByType image/x-icon                  "access plus 1 year"
-    ExpiresByType font/woff2                    "access plus 1 year"
-    ExpiresByType application/font-woff2        "access plus 1 year"
+    ExpiresByType application/javascript        "access plus 1 day"
+    ExpiresByType text/javascript               "access plus 1 day"
     ExpiresByType application/xml               "access plus 1 day"
     ExpiresByType text/xml                      "access plus 1 day"
 </IfModule>
 
 # Long-cache static assets with immutable hint
 <IfModule mod_headers.c>
-    <FilesMatch "\.(woff2|png|jpe?g|svg|ico)$">
-        Header set Cache-Control "public, max-age=31536000, immutable"
-    </FilesMatch>
-    <FilesMatch "\.css$">
+    <FilesMatch "\.(woff2|png|jpe?g|svg|ico|avif|webp|css)$">
         Header set Cache-Control "public, max-age=31536000, immutable"
     </FilesMatch>
     <FilesMatch "\.html$">
@@ -116,22 +112,9 @@ RewriteRule ^$ /it/ [R=302,L]
 # ETags for validation revalidation (Cache-Control immutable still wins for static assets)
 FileETag MTime Size
 
-# Block hidden files (except .well-known)
-<FilesMatch "^\.(?!well-known)">
-    Require all denied
-</FilesMatch>
 <IfModule mod_mime.c>
     AddType image/avif .avif
     AddType image/webp .webp
-</IfModule>
-<IfModule mod_expires.c>
-    ExpiresByType image/avif                    "access plus 1 year"
-    ExpiresByType image/webp                    "access plus 1 year"
-</IfModule>
-<IfModule mod_headers.c>
-    <FilesMatch "\.(avif|webp)$">
-        Header set Cache-Control "public, max-age=31536000, immutable"
-    </FilesMatch>
 </IfModule>
 
 # Disable directory listing

@@ -48,7 +48,7 @@ Cela ajoutera automatiquement la mention suivante à votre message :
 
 ## 4. Guide technique — isit-europe.org
 
-Site **HTML statique** — pas de framework, pas de JavaScript, pas de build. Chaque langue dans son propre sous-dossier, déployé par FTP sur le serveur Apache OVH.
+Site **HTML statique** — pas de framework, pas de build. Le seul JavaScript est `js/matomo.js` (mesure d'audience). Chaque langue a son propre sous-dossier, sauf l'anglais, à la racine. Le site tourne sur un serveur Apache OVH.
 
 ### Langues disponibles
 
@@ -62,29 +62,32 @@ Site **HTML statique** — pas de framework, pas de JavaScript, pas de build. Ch
 
 ### Modifier le contenu
 
-- Éditer `index.html` ou `legal-notices.html` dans **chaque** dossier de langue.
+- Éditer la page concernée dans **chaque** dossier de langue.
+- Après une modification de `css/site.css`, augmenter `?v=` dans les 30 pages : les navigateurs gardent la feuille un an.
+- Avant la Pull Request, lancer `python3 .github/check_site.py`.
 - Toujours synchroniser toutes les versions linguistiques (chiffres, dates, textes).
 
 ### Ajouter une nouvelle langue
 
 1. Créer un sous-dossier (ex. `nl/`).
-2. Copier `it/index.html` et `it/legal-notices.html` comme base.
+2. Copier les six pages de `it/` comme base.
 3. Traduire tout le texte visible. Conserver la structure HTML, les noms de classes et les attributs.
 4. Ajouter `<link rel="alternate" hreflang="nl" href="https://isit-europe.org/nl/" />` dans le `<head>` de **chaque** page existante.
-5. Ajouter la langue dans le nav `.lang-switcher` de **chaque** page.
+5. Ajouter la langue dans le nav `.langs` de **chaque** page.
 6. Ajouter les nouvelles URLs dans `sitemap.xml` avec les alternates `xhtml:link`.
-7. Mettre à jour `README.md`.
+7. Ajouter la redirection de langue dans `.htaccess`.
+8. Mettre à jour `README.md`.
 
 ### Règles SEO
 
 - Chaque page doit avoir `<link rel="canonical">`, tous les alternates `hreflang` (dont `x-default`), un `<title>` et une `<meta name="description">` uniques.
 - Titre ≤ 65 caractères. Description 120–160 caractères.
-- Un seul `<h1>` par page. Les sous-sections utilisent `<h3>`, pas `<h2>`.
+- Un seul `<h1>` par page. Les sections utilisent `<h2>`, leurs sous-sections `<h3>`.
 - Mettre à jour `<lastmod>` dans `sitemap.xml` à chaque modification.
 
 ### Déploiement
 
-Uploader les fichiers modifiés via FTP. Vider le cache CDN OVH après livraison si les changements ne sont pas immédiatement visibles.
+Copier les fichiers modifiés sur le serveur (scp ou SFTP). Vider le cache CDN OVH après livraison si les changements ne sont pas immédiatement visibles.
 
 ### Messages de commit
 

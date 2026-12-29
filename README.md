@@ -27,7 +27,7 @@ Available in five languages — root is English (default for `x-default`):
 | 🇮🇹 Italiano | <https://isit-europe.org/it/> | `it` |
 | 🇪🇸 Español | <https://isit-europe.org/es/> | `es` |
 
-Each translation lives in its own subdirectory with full `hreflang` cross-references, localised Open Graph / Twitter Card / JSON-LD metadata, and an in-page language switcher (`.lang-switcher`).
+Each translation lives in its own subdirectory with full `hreflang` cross-references, localised Open Graph / Twitter Card / JSON-LD metadata, and an in-page language switcher (`.langs`).
 
 ### Automatic language redirect
 
@@ -35,66 +35,19 @@ Requests to `/` are redirected (`302`) to the matching language subdirectory bas
 
 ## Project structure
 
-```
-isit-europe/
-├── index.html                        # Main page (EN, default)
-├── about.html                        # Project/network presentation (EN)
-├── legal-notices.html                # Legal notices & privacy policy (EN)
-├── accessibility-declaration.html    # Accessibility statement (EN, WCAG 2.1 AA)
-├── ecodesign.html                    # Eco-design level (EN), measured with nr-analysis-cli
-├── fr/                                # French version
-│   ├── index.html
-│   ├── about.html
-│   ├── legal-notices.html
-│   ├── declaration-accessibilite.html  # RGAA-structured, French legal recourse
-│   └── ecoconception.html
-├── de/                                # German version
-│   ├── index.html
-│   ├── about.html
-│   ├── legal-notices.html
-│   ├── barrierefreiheitserklaerung.html
-│   └── oekodesign.html
-├── it/                                # Italian version
-│   ├── index.html
-│   ├── about.html
-│   ├── legal-notices.html
-│   ├── dichiarazione-di-accessibilita.html
-│   └── ecoprogettazione.html
-├── es/                                # Spanish version
-│   ├── index.html
-│   ├── about.html
-│   ├── legal-notices.html
-│   ├── declaracion-de-accesibilidad.html
-│   └── ecodiseno.html
-├── robots.txt                        # Search engine directives
-├── sitemap.xml                       # XML sitemap (all 5 languages, reciprocal hreflang alternates)
-├── llms.txt                          # Plain-text summary for AI/LLM crawlers (GPTBot, ClaudeBot, PerplexityBot…)
-├── .htaccess                         # Apache: HTTPS, security headers, cache, gzip/brotli, language auto-redirect, CSP
-├── css/
-│   └── site.css                      # Stylesheet of all public pages (includes self-hosted font declarations)
-├── js/
-│   └── matomo.js                     # Cookieless Matomo analytics loader (external, CSP script-src 'self')
-├── fonts/                            # Self-hosted Open Sans (GDPR compliant, no Google Fonts)
-│   ├── open-sans-400-latin.woff2
-│   ├── open-sans-400-latin-ext.woff2
-│   ├── open-sans-800-latin.woff2
-│   └── open-sans-800-latin-ext.woff2
-├── logos-resized/                    # Aspect-ratio-correct partner logos for the homepage strip (AVIF/WebP/PNG)
-│   ├── isit-be.{avif,webp,png}
-│   ├── inr-fr.{avif,webp,png}
-│   └── isit-ch.{avif,webp,png}
-└── medias/                           # Full-size organisation logos and favicon
-    ├── isit-be.png
-    ├── inr-fr.png
-    ├── isit-ch.png
-    └── favicon.png
-```
+- Root: English pages. `fr/`, `de/`, `it/`, `es/`: the same six pages in each language (home, about, legal notices, cookies, accessibility statement, eco-design). Some file names are translated.
+- `css/site.css`: the only stylesheet. `js/matomo.js`: cookieless analytics loader.
+- `fonts/`: Open Sans, one variable font file per character set (weights 400 to 800).
+- `logos-resized/`: homepage partner logos (AVIF, WebP, PNG). `medias/`: favicon, social sharing image and the logo declared in the structured data.
+- `.htaccess`: HTTPS, language redirect, security headers, cache, compression.
+- `sitemap.xml`, `robots.txt`, `llms.txt`: search engines and AI crawlers.
+- `.github/check_site.py`: checks links, anchors, `hreflang`, sitemap and JSON-LD. It runs on every pull request; run it locally with `python3 .github/check_site.py`.
 
 ## Technical choices
 
 ### Architecture
 - **Static HTML** — no CMS, no build step, no server-side runtime
-- **JavaScript kept minimal and external** — no framework; the only script is `js/matomo.js` (analytics loader), a same-origin file, never inline (required by the CSP below)
+- **JavaScript kept minimal and external** — no framework; the only script in this repository is `js/matomo.js`, a same-origin file that loads two scripts from the Matomo server, never inline (required by the CSP below)
 - **Self-hosted fonts** — Open Sans served locally, no request to Google Fonts (GDPR)
 - **Zero cookies** — Matomo runs in `disableCookies` mode; no cookie of any kind is set, no third-party tracker beyond the self-hosted Matomo instance
 - **Preloaded critical fonts** — `<link rel="preload" as="font" crossorigin>` for LCP
@@ -126,7 +79,7 @@ isit-europe/
 - `-webkit-text-size-adjust: 100%`
 - `touch-action: manipulation` (no 300 ms tap delay)
 - Touch targets ≥ 44 px on every interactive element (logos, language switcher)
-- Responsive flex layout, breakpoint at 782 px
+- Responsive flex layout, breakpoint at 50rem (800 px)
 
 ### SEO
 - Canonical URL on every page
@@ -137,7 +90,7 @@ isit-europe/
 - [`llms.txt`](./llms.txt) at the site root gives AI/LLM crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended…) a compact, structured summary of the network and its pages — none of them are blocked in `robots.txt`
 
 ### GDPR
-- No personal data collected, no form, no cookie, no third-party request
+- No personal data collected, no form, no cookie; the only external requests go to our own Matomo server
 - Privacy policy translated into five languages, with the full GDPR rights enumeration (access, rectification, erasure, restriction, portability, objection)
 - Dedicated DPO contact (`dpo@institutnr.org`)
 - CNIL (French data-protection authority) reference
@@ -173,4 +126,5 @@ Contributions are welcome, **via pull request only** — direct pushes to `main`
 ## Licence
 
 © ISIT Europe — Institut du Numérique Responsable (INR France), ISIT Belgium, ISIT Switzerland.
-All rights reserved unless otherwise stated.
+
+Licensed under the EUPL 1.2 (European Union Public Licence): see [LICENSE](./LICENSE). The licence does not cover the names, logos and trademarks of the member organisations. The Open Sans font keeps its own licence, the SIL Open Font License 1.1.
