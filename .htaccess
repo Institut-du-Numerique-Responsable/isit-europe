@@ -66,18 +66,11 @@ RewriteRule ^$ /it/ [R=302,L]
     # Cross-Origin Headers
     Header always set Cross-Origin-Opener-Policy "same-origin"
     Header always set Cross-Origin-Resource-Policy "same-origin"
-    Header always set Cross-Origin-Embedder-Policy "require-corp"
+    # require-corp bloquait les scripts Matomo, servis sans en-tête CORP.
+    Header always set Cross-Origin-Embedder-Policy "credentialless"
     
     Header unset X-Powered-By
     Header unset Server
-</IfModule>
-
-# Tableau de suivi interne : hors index. Le noindex passe aussi par l'en-tête,
-# robots.txt ne doit pas bloquer cette page (sinon Google ne lit pas le noindex).
-<IfModule mod_headers.c>
-    <FilesMatch "^monitoring\.html$">
-        Header always set X-Robots-Tag "noindex, nofollow"
-    </FilesMatch>
 </IfModule>
 
 # Compression

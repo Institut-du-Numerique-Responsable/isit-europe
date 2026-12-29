@@ -1,8 +1,4 @@
 User-agent: *
 Allow: /
 
-# /pages/monitoring.html porte une balise noindex et un en-tête X-Robots-Tag.
-# Ne pas la bloquer ici : un robot bloqué ne lit pas le noindex, et Google
-# indexe alors l'URL d'après les liens du pied de page.
-
 Sitemap: https://isit-europe.org/sitemap.xml
