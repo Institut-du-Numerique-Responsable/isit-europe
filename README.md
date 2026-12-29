@@ -66,16 +66,13 @@ isit-europe/
 │   ├── legal-notices.html
 │   ├── declaracion-de-accesibilidad.html
 │   └── ecodiseno.html
-├── pages/
-│   ├── monitoring.html               # Self-hosted uptime/SEO/eco-design dashboard (noindex, client-side only)
-│   └── monitoring.js                 # Dashboard logic (external, CSP script-src 'self')
 ├── robots.txt                        # Search engine directives
 ├── sitemap.xml                       # XML sitemap (all 5 languages, reciprocal hreflang alternates)
 ├── llms.txt                          # Plain-text summary for AI/LLM crawlers (GPTBot, ClaudeBot, PerplexityBot…)
 ├── .htaccess                         # Apache: HTTPS, security headers, cache, gzip/brotli, language auto-redirect, CSP
 ├── css/
 │   ├── site.css                      # Stylesheet of all public pages (includes self-hosted font declarations)
-│   └── stylesheet.css                # Legacy stylesheet, still used by the monitoring dashboard
+│   └── stylesheet.css                # Legacy stylesheet, no longer used by any page
 ├── js/
 │   └── matomo.js                     # Cookieless Matomo analytics loader (external, CSP script-src 'self')
 ├── fonts/                            # Self-hosted Open Sans (GDPR compliant, no Google Fonts)
@@ -98,20 +95,21 @@ isit-europe/
 
 ### Architecture
 - **Static HTML** — no CMS, no build step, no server-side runtime
-- **JavaScript kept minimal and external** — no framework; the only scripts are `js/matomo.js` (analytics loader) and `pages/monitoring.js` (internal dashboard), both same-origin files, never inline (required by the CSP below)
+- **JavaScript kept minimal and external** — no framework; the only script is `js/matomo.js` (analytics loader), a same-origin file, never inline (required by the CSP below)
 - **Self-hosted fonts** — Open Sans served locally, no request to Google Fonts (GDPR)
 - **Zero cookies** — Matomo runs in `disableCookies` mode; no cookie of any kind is set, no third-party tracker beyond the self-hosted Matomo instance
 - **Preloaded critical fonts** — `<link rel="preload" as="font" crossorigin>` for LCP
 
 ### Security headers (`.htaccess`)
 - `Strict-Transport-Security` (HSTS, 2 years, includeSubDomains, preload)
-- `Content-Security-Policy` — `default-src 'self'`, `script-src 'self' https://analytic.institutnr.org:8443`, `connect-src 'self' https://analytic.institutnr.org:8443`, `object-src 'none'`, `frame-ancestors 'none'`, `base-uri 'self'`, `form-action 'self'`, `upgrade-insecure-requests`. All scripts must be external same-origin files (or the explicitly allow-listed Matomo host) — inline `<script>` blocks are blocked and will silently fail; this bit the team once already (Matomo and the monitoring dashboard were dead in production until the policy was relaxed from `script-src 'none'`), watch for it when adding new scripts.
+- `Content-Security-Policy` — `default-src 'self'`, `script-src 'self' https://analytic.institutnr.org:8443`, `connect-src 'self' https://analytic.institutnr.org:8443`, `object-src 'none'`, `frame-ancestors 'none'`, `base-uri 'self'`, `form-action 'self'`, `upgrade-insecure-requests`. All scripts must be external same-origin files (or the explicitly allow-listed Matomo host) — inline `<script>` blocks are blocked and will silently fail; this bit the team once already (Matomo was dead in production until the policy was relaxed from `script-src 'none'`), watch for it when adding new scripts.
 - `X-Frame-Options: DENY`
 - `X-Content-Type-Options: nosniff`
 - `Referrer-Policy: strict-origin-when-cross-origin`
 - `Permissions-Policy` — geolocation, microphone, camera, payment, usb, interest-cohort all disabled
 - `Cross-Origin-Opener-Policy: same-origin`
 - `Cross-Origin-Resource-Policy: same-origin`
+- `Cross-Origin-Embedder-Policy: credentialless`: keep this value. `require-corp` blocks the Matomo scripts, which the analytics server sends without a CORP header.
 - `X-Powered-By` and `Server` headers stripped
 
 ### Performance
@@ -168,12 +166,6 @@ Target: WCAG 2.1 level AA. Current status is **partial conformance**, based on a
 ## Eco-design
 
 [`ecodesign.html`](./ecodesign.html) and its four translations publish the results of an audit run with [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli). After a change to the layout, assets or server configuration, run the audit again and update the figures, the tool version and the date in all five languages.
-
-## Monitoring
-
-[`pages/monitoring.html`](./pages/monitoring.html) is a self-hosted, client-side dashboard that runs same-origin `fetch()` checks (SEO, eco-design, page/asset availability) directly in the browser — no build, no backend. It is deliberately `noindex, nofollow` (meta tag and `X-Robots-Tag` header), since it is an operational tool, not public content. It must stay crawlable in `robots.txt`: a blocked page keeps its noindex unread, and Google then indexes the URL from the footer links.
-
-It **must be served over HTTP(S)** (deployed site, or a local static server such as `python3 -m http.server`) — opening the file directly (`file://`) breaks every check, since `fetch()` cannot resolve same-origin relative paths without a real origin.
 
 ## Contributing
 

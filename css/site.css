@@ -33,8 +33,7 @@
 }
 
 /* Feuille commune du site. Le serveur la met en cache un an :
-   augmenter ?v= dans les pages à chaque modification.
-   La page de supervision garde stylesheet.css. */
+   augmenter ?v= dans les pages à chaque modification. */
 :root {
   color-scheme: light dark;
   --bg: #f7f9fa;
