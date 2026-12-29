@@ -14,7 +14,7 @@ RewriteRule .* https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 # FilesMatch below only tests the file name, so files inside .remember/ were served.
 RewriteRule (^|/)\.(?!well-known(/|$)) - [F,L]
 
-# Internal code map, tracked in Git but not meant for visitors.
+# Internal code map: refuse it even if a deploy copies the folder by mistake.
 RewriteRule ^graphify-out(/|$) - [F,L]
 
 # ----- Language auto-redirect (Accept-Language based) -----
