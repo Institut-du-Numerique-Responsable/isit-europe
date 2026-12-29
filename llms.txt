@@ -27,7 +27,7 @@
 - [Sustainable IT Certificate](https://institutnr.org/sustainable-it-certificate-of-knowledge): knowledge certification exam following the MOOC.
 - [Sustainable IT Label](https://isit-be.org/the-sustainable-it-label): demanding validation of an organisation's global Sustainable IT approach.
 - [Digital Experts Directory](https://experts.isit-europe.org/): directory of qualified Sustainable IT experts across Europe.
-- [Open source projects](https://institut-du-numerique-responsable.github.io/en/): 25 open source repositories presented on one page in six languages (FR, EN, DE, NL, ES, IT). Sustainable IT skills for AI coding assistants, open to everyone: [`green-claude`](https://institut-du-numerique-responsable.github.io/green-claude/) (Claude Code), [`green-codex`](https://institut-du-numerique-responsable.github.io/green-codex/) (Codex), [`green-vibe`](https://github.com/Institut-du-Numerique-Responsable/green-vibe) (Mistral Vibe) and [`green-skill`](https://institut-du-numerique-responsable.github.io/green-skill/) for 11 other assistants. Source code on [GitHub](https://github.com/Institut-du-Numerique-Responsable).
+- [Open source projects](https://institut-du-numerique-responsable.github.io/en/): 25 open source repositories presented on one page in six languages (FR, EN, DE, NL, ES, IT). Sustainable IT skills for AI coding assistants, open to everyone: [`green-claude`](https://institut-du-numerique-responsable.github.io/green-claude/) (Claude Code), [`green-codex`](https://institut-du-numerique-responsable.github.io/green-codex/) (Codex), [`green-vibe`](https://github.com/Institut-du-Numerique-Responsable/green-vibe) (Mistral Vibe) and [`green-skill`](https://institut-du-numerique-responsable.github.io/green-skill/) for 11 other assistants. Source code on [GitHub](https://github.com/Institut-du-Numerique-Responsable), including this website.
 - [Perf Sentinel](https://perf-sentinel.dev/): lightweight, polyglot open-source tool that detects performance anti-patterns (N+1 queries, redundant calls, slow I/O) in execution traces and scores their carbon impact.
 - [Sustainable IT Clause Library](https://institutnr.org/clausier-numerique-ecoresponsable): 102 model clauses by INR and the FTCC for bringing Sustainable IT into IT procurement (RFI/RFP, tender specifications, contracts). CC BY 4.0, in French.
 
@@ -42,7 +42,7 @@
 ## Pages
 
 - [Home](https://isit-europe.org/): network overview, mission, the three member institutes.
-- [About](https://isit-europe.org/about.html): origin, mission, full project list, and the self-hosted website behind the network.
+- [About](https://isit-europe.org/about.html): origin, mission, full project list, and the open source website behind the network ([source code](https://github.com/Institut-du-Numerique-Responsable/isit-europe), EUPL 1.2).
 - [Legal notices](https://isit-europe.org/legal-notices.html): publisher information and privacy policy.
 - [Accessibility declaration](https://isit-europe.org/accessibility-declaration.html): WCAG 2.1 AA conformance status and accessibility contact.
 - [Eco-design](https://isit-europe.org/ecodesign.html): eco-design level of this website, measured with [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli).
