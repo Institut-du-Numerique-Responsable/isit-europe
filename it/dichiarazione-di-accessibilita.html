@@ -21,7 +21,7 @@
 
     <!-- Preload critical assets -->
     <link rel="preload" href="../fonts/open-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/site.css?v=3">
+    <link rel="stylesheet" href="../css/site.css?v=4">
     <link rel="preconnect" href="https://analytic.institutnr.org:8443">
 
     <!-- Open Graph -->
@@ -98,7 +98,7 @@
 
       <section>
         <h2>Stato di conformità</h2>
-        <p>Questo sito è in stato di <strong>conformità parziale</strong>: il sito segue in gran parte le WCAG 2.1 AA, sulla base di un'autovalutazione interna (revisione manuale del codice - struttura semantica, contrasto colore, navigazione da tastiera, testi alternativi, visibilità del focus). Non è stato condotto un audit formale di terze parti secondo la griglia completa dei 106 criteri del RGAA; non viene pertanto rivendicato alcun tasso di conformità percentuale.</p>
+        <p>Questo sito è in stato di <strong>conformità parziale</strong>: il sito segue in gran parte le WCAG 2.1 AA, sulla base di un'autovalutazione interna. Il 29 dicembre 2026 abbiamo svolto un pre-audit delle 30 pagine pubbliche secondo i 106 criteri del RGAA 4.1.2, lo standard francese per l'accessibilità. Nessun soggetto terzo ha verificato il sito; non rivendichiamo quindi alcun tasso di conformità percentuale.</p>
       </section>
 
       <section>
@@ -106,7 +106,7 @@
         <h3>Limiti noti</h3>
         <ul>
           <li>Alcuni siti partner esterni collegati da questo sito (organizzazioni membre, piattaforme di progetto) non sono sotto il nostro controllo e potrebbero non raggiungere lo stesso livello di accessibilità.</li>
-          <li>Non è stata ancora registrata una sessione di test formale con tecnologie assistive (combinazione <span lang="en">screen reader</span> + browser); la verifica si è limitata a una revisione manuale del codice e del contrasto.</li>
+          <li>Non abbiamo ancora provato il sito con tecnologie assistive (<span lang="en">screen reader</span> e browser). Alcuni difetti potrebbero essere sfuggiti al pre-audit.</li>
         </ul>
         <h3>Contenuti non soggetti all'obbligo di accessibilità</h3>
         <ul>
@@ -117,6 +117,7 @@
       <section>
         <h2>Redazione di questa dichiarazione</h2>
         <p>Questa dichiarazione è stata redatta il <strong>23 luglio 2026</strong>. È stata aggiornata il <strong>19 dicembre 2026</strong>, dopo la nuova impaginazione del sito: i rapporti di contrasto delle nuove coppie di colori sono stati ricalcolati (da 4,81:1 a 14,82:1), ogni link di progetto riporta ora il nome del progetto, e le domande frequenti usano blocchi espandibili nativi, utilizzabili da tastiera.</p>
+        <p>L'abbiamo aggiornata di nuovo il <strong>29 dicembre 2026</strong>, dopo il pre-audit. Abbiamo corretto le tre non conformità rilevate: passaggi in lingua straniera senza indicazione della lingua (criterio 8.7), interruzioni di riga usate come spaziatura nelle note legali (8.9) e titoli principali collocati fuori dall'area del contenuto principale (9.2).</p>
         <h3>Tecnologie utilizzate</h3>
         <ul>
           <li>HTML5</li>
@@ -124,13 +125,9 @@
           <li>Nessun framework JavaScript lato client - una minima quantità di JavaScript nativo è utilizzata solo per la misurazione del pubblico senza cookie.</li>
         </ul>
         <h3>Ambiente di test</h3>
-        <p>Verifiche effettuate manualmente in un browser desktop corrente (basato su Chromium), con calcolo automatizzato dei rapporti di contrasto colore (formula WCAG 2.1) per tutte le coppie colore testo/sfondo definite nel foglio di stile.</p>
+        <p>Chromium su computer desktop, a 1280, 360 e 320 pixel di larghezza, con tema chiaro e tema scuro: axe-core 4.11, Nu HTML Checker, navigazione da tastiera su ogni pagina e revisione manuale del codice.</p>
         <h3>Pagine verificate</h3>
-        <ol>
-          <li>Pagina iniziale - <a href="/it/">isit-europe.org/it/</a> (e versioni EN, FR, DE, ES)</li>
-          <li>Note legali &amp; informativa sulla privacy - <a href="/it/legal-notices.html">/it/legal-notices.html</a> · <a href="/it/cookies.html">Cookies</a> (e versioni localizzate)</li>
-          <li>Questa dichiarazione di accessibilità</li>
-        </ol>
+        <p>Le 30 pagine pubbliche del sito, nelle cinque lingue.</p>
       </section>
 
       <section>
@@ -141,7 +138,7 @@
         </ul>
       </section>
 
-      <p class="legal-update"><em>Ultimo aggiornamento: 19 dicembre 2026</em></p>
+      <p class="legal-update"><em>Ultimo aggiornamento: 29 dicembre 2026</em></p>
   </div>
   </main>
 

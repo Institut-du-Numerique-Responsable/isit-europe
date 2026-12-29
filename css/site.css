@@ -145,7 +145,7 @@ footer { border-top: 1px solid var(--line); padding: 2rem 0; font-size: .9rem; }
 .page code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; overflow-wrap: anywhere; }
 .legal-update { margin-top: 2.5rem; font-size: .9rem; color: var(--muted); }
 .info-table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
-.info-table th, .info-table td { padding: .6rem .5rem .6rem 0; text-align: left; }
+.info-table th, .info-table td { padding: .6rem .5rem .6rem 0; text-align: left; hyphens: auto; }
 .info-table thead tr { border-bottom: 2px solid var(--title); }
 .info-table tbody tr { border-bottom: 1px solid var(--line); }
 
