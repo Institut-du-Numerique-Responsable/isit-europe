@@ -2,6 +2,8 @@
 
 Merci de l'intérêt que vous portez aux projets open source de l'Institut du Numérique Responsable (INR). Pour maintenir la transparence et la sécurité juridique de nos projets, nous demandons à tous les contributeurs d'accepter le Certificat d'Origine du Développeur (DCO).
 
+> **Double authentification (2FA) obligatoire.** L'INR la demande à tous les membres et collaborateurs de ses dépôts, et la recommande à toute personne qui contribue. Activez-la sur votre compte GitHub : [mode d'emploi](https://docs.github.com/fr/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication).
+
 ## 1. Comment contribuer ?
 
 Toute contribution (correction de bug, nouvelle fonctionnalité, documentation) doit suivre les étapes suivantes :
@@ -103,3 +105,13 @@ content: update member count to 290 total
 ### Contact
 
 Questions ou corrections : [contact@institutnr.org](mailto:contact@institutnr.org)
+
+## 5. Usage de l'IA
+
+Vous avez utilisé un outil d'IA pour préparer une issue, une pull request ou une analyse (audit, rapport, résultat de scan) ? Indiquez dans la description :
+
+- l'outil et le modèle, avec sa version, par exemple « Claude Code, Claude Opus 5.6 » ou « Ollama, qwen3-coder 30B » ;
+- son rôle : recherche, rédaction, code, traduction ou analyse ;
+- ce que vous avez relu ou testé vous-même.
+
+Sans IA, écrivez « aucune ». Vous restez responsable du contenu que vous proposez. Citez l'outil dans la description, sans l'ajouter comme auteur ou coauteur des commits.
